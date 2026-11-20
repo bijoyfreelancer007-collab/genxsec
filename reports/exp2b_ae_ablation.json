@@ -1,0 +1,64 @@
+{
+  "created_utc": "2026-11-20T18:53:59.557671+00:00",
+  "variants": {
+    "V0_full": [],
+    "V1_drop_FIN": [
+      "FIN Flag Count"
+    ],
+    "V2_drop_all_tcp_flags": [
+      "FIN Flag Count",
+      "SYN Flag Count",
+      "RST Flag Count",
+      "PSH Flag Count",
+      "ACK Flag Count",
+      "URG Flag Count",
+      "CWE Flag Count",
+      "ECE Flag Count"
+    ],
+    "V3_drop_top5": [
+      "FIN Flag Count",
+      "Active Std",
+      "Down/Up Ratio",
+      "Bwd IAT Min",
+      "Idle Std"
+    ]
+  },
+  "results": {
+    "V0_full": {
+      "tag": "V0_full",
+      "n_features": 77,
+      "roc_auc": 0.9725287478652922,
+      "average_precision": 0.9395679522043944,
+      "f1_at_5pct_fpr": 0.8808034769246048,
+      "recall": 0.8700460543978852,
+      "precision": 0.8918302434997063
+    },
+    "V1_drop_FIN": {
+      "tag": "V1_drop_FIN",
+      "n_features": 76,
+      "roc_auc": 0.9695554134356819,
+      "average_precision": 0.9146111715839325,
+      "f1_at_5pct_fpr": 0.8682357791473303,
+      "recall": 0.8481082588133247,
+      "precision": 0.8893418659043659
+    },
+    "V2_drop_all_tcp_flags": {
+      "tag": "V2_drop_all_tcp_flags",
+      "n_features": 69,
+      "roc_auc": 0.9716731197258625,
+      "average_precision": 0.9366612808314388,
+      "f1_at_5pct_fpr": 0.8721107856977308,
+      "recall": 0.8548202226306768,
+      "precision": 0.8901152663383584
+    },
+    "V3_drop_top5": {
+      "tag": "V3_drop_top5",
+      "n_features": 72,
+      "roc_auc": 0.975062464784987,
+      "average_precision": 0.94317520173299,
+      "f1_at_5pct_fpr": 0.8719414378699316,
+      "recall": 0.8545259288325313,
+      "precision": 0.8900815823863789
+    }
+  }
+}
