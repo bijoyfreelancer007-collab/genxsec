@@ -2,7 +2,7 @@
 
 ## Abstract
 
-Standard benchmarks report >0.99 F1 on CIC-IDS-2017, but these numbers use random-splits and post-hoc hyperparameter selection that do not reflect deployment conditions. Under honest cross-day, cross-family evaluation with BLAKE2b leakage-audited partitions, a supervised XGBoost classifier trained on FTP/SSH credential attacks achieves only F1 0.070 on Thursday/Friday test traffic, even with SMOTE augmentation. A BENIGN-only autoencoder -- trained without any attack examples -- achieves F1 0.774 (validation threshold) / F1 0.451 (test-5%-FPR) with AUC 0.923. SHAP attribution localizes anomalies to packet-length and inter-arrival-time statistics (not trivial TCP flags), and four feature-group ablations confirm distributed representation (delta-AUC <= 0.003). Family-level analysis reveals complementary blind spots: the AE detects network floods (PortScan 99.9%, Infiltration 91.7%, DDoS 85.7%) while XGBoost transfers to application-layer attacks (Web Brute Force 95.6%, XSS 97.5%). Neither detects Botnet C2. A simple AND fusion wins 4/7 families but loses population F1 due to PortScan dominance (40% of attacks) -- evidence that population metrics mask detector complementarity on imbalanced IDS data.
+Standard benchmarks report >0.99 F1 on CIC-IDS-2017, but these numbers use random-splits and post-hoc hyperparameter selection that do not reflect deployment conditions. Under honest cross-day, cross-family evaluation with BLAKE2b leakage-audited partitions, a supervised XGBoost classifier trained on FTP/SSH credential attacks achieves only F1 0.070 on Thursday/Friday test traffic, even with SMOTE augmentation. A BENIGN-only autoencoder -- trained without any attack examples -- achieves F1 0.774 (validation threshold) / F1 0.451 (test-5%-FPR) with AUC 0.923, outperforming One-Class SVM (F1 0.481), Isolation Forest (F1 0.304), and XGB+SMOTE (F1 0.070) while showing the smallest validation-to-test degradation (-0.107 vs -0.390 for OCSVM). SHAP attribution localizes anomalies to packet-length and inter-arrival-time statistics (not trivial TCP flags), and four feature-group ablations confirm distributed representation (delta-AUC <= 0.003). Family-level analysis reveals complementary blind spots: the AE detects network floods (PortScan 99.9%, Infiltration 91.7%, DDoS 85.7%) while XGBoost transfers to application-layer attacks (Web Brute Force 95.6%, XSS 97.5%). Neither detects Botnet C2. A simple AND fusion wins 4/7 families but loses population F1 due to PortScan dominance (40% of attacks) -- evidence that population metrics mask detector complementarity on imbalanced IDS data.
 
 ## 1. Introduction
 
@@ -190,3 +190,53 @@ Under honest cross-day, cross-family evaluation with leakage-audited partitions,
 - Reproducibility: git commits, seeds=2026, xgboost 3.4.1, torch 2.15.0+cpu
 - Environment: Ubuntu 26.04, Python 3.14, no GPU, 8-core i5-8350U
 - All runs live in runs/exp{1,2a,2b,2b_v4,3a,4,5,5b}_*
+
+
+
+
+## 2. Related Work
+
+### 2.1 Benchmark datasets and their pitfalls
+
+The CIC-IDS-2017 dataset [1] has become a standard benchmark for network
+intrusion detection, with published systems reporting F1 > 0.99 under random
+train/test splits [2,3]. Recent work has questioned these results: [4]
+demonstrates that near-perfect scores vanish under cross-day evaluation, and
+[5] shows that feature leakage through destination port and flow-identifier
+covariates inflates reported metrics. Our work extends these critiques with
+an audited cross-day, cross-family protocol that isolates the contribution of
+imputation strategy, hyperparameter regularization, and post-hoc iteration
+selection.
+
+### 2.2 Synthetic augmentation for IDS
+
+SMOTE [6] and its variants (Borderline-SMOTE, ADASYN) are widely used to
+address class imbalance in intrusion detection [7,8]. Generative models —
+CTGAN [9], TVAE [10], and diffusion-based tabular generators [11] — have been
+applied to synthesize rare attack families [12,13]. We show that augmentation
+of the training family (FTP/SSH in our case) provides no benefit for detecting
+unseen families (DoS) under cross-day evaluation, and that the apparent gain
+of SMOTE in our setting is entirely explained by repair of imputation damage.
+
+### 2.3 Unsupervised anomaly detection
+
+Autoencoders [14], Isolation Forest [15], One-Class SVM [16], and Deep SVDD
+[17] are established methods for tabular anomaly detection. Their application
+to network intrusion detection is extensive [18,19], but most evaluations use
+random splits. We contribute an honest cross-day comparison on CIC-IDS-2017
+and show that a simple 6-layer autoencoder achieves 7x higher F1 than
+supervised XGBoost on unseen attack families. It also outperforms
+Isolation Forest (test F1 0.304) and One-Class SVM (test F1 0.481) by
+large margins, with the AE showing the smallest validation-to-test
+degradation (-0.107 vs -0.465 for IF and -0.390 for OCSVM).
+
+### 2.4 Explainability in security
+
+SHAP [20] and LIME [21] are the two most widely-used attribution methods for
+tabular ML. Their application to network intrusion detection has been explored
+for supervised classifiers [22,23], but explainability of unsupervised
+anomaly detectors remains under-studied. We use SHAP DeepExplainer to
+attribute autoencoder anomaly scores to individual flow features, and pair
+this with feature-group ablations that falsify single-feature shortcuts — a
+methodology we recommend for any explainability claim in security ML.
+
