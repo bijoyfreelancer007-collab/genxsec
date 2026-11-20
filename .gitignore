@@ -10,3 +10,13 @@ last_log
 job.pid
 outputs/
 *.pcap
+
+# not for GitHub
+data/
+.venv/
+__pycache__/
+*.pid
+last_log
+latest_*
+runs/exp2_ae_benign_20261120T175319Z/validation_per_feature_sqerr.parquet
+runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/targeted_composite_shap_v2/full_population_shap_census_v1/full_population_shap.parquet
