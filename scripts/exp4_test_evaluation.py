@@ -153,8 +153,9 @@ def main():
     log(f"AE test scores: min={s_ae_te.min():.4g}  max={s_ae_te.max():.4g}  mean={s_ae_te.mean():.4g}")
 
     log("\n=== XGBoost(SMOTE): retrain + predict test ===")
-    med = Xtr.median()
-    Xtr_i = Xtr.fillna(med).astype(np.float32)
+    Xtr_df = pd.DataFrame(Xtr, columns=cols)
+    med = Xtr_df.median()
+    Xtr_i = Xtr_df.fillna(med).astype(np.float32).to_numpy()
     Xte_xg = pd.DataFrame(Xte, columns=cols).fillna(med).astype(np.float32).to_numpy()
     pos = int(ytr.sum()); neg = len(ytr) - pos
     desired = neg // 5
