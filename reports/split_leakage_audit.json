@@ -1,0 +1,205 @@
+{
+  "created_utc": "2026-11-09T06:05:54.135923+00:00",
+  "method": "BLAKE2b-160 of canonicalized 77 feature values",
+  "label_excluded_from_fingerprint": true,
+  "numeric_values_canonicalized": true,
+  "source_files": [
+    {
+      "file": "Monday-WorkingHours.pcap_ISCX.csv",
+      "partition": "train",
+      "rows": 529918,
+      "malformed_rows": 0,
+      "duplicate_feature_column_mismatches": 0,
+      "nonnumeric_feature_values": 0,
+      "labels": {
+        "BENIGN": 529918
+      }
+    },
+    {
+      "file": "Tuesday-workingHours.pcap_ISCX.csv",
+      "partition": "train",
+      "rows": 445909,
+      "malformed_rows": 0,
+      "duplicate_feature_column_mismatches": 0,
+      "nonnumeric_feature_values": 0,
+      "labels": {
+        "BENIGN": 961992,
+        "FTP-Patator": 7938,
+        "SSH-Patator": 5897
+      }
+    },
+    {
+      "file": "Wednesday-workingHours.pcap_ISCX.csv",
+      "partition": "validation",
+      "rows": 692703,
+      "malformed_rows": 0,
+      "duplicate_feature_column_mismatches": 0,
+      "nonnumeric_feature_values": 0,
+      "labels": {
+        "BENIGN": 440031,
+        "DoS slowloris": 5796,
+        "DoS Slowhttptest": 5499,
+        "DoS Hulk": 231073,
+        "DoS GoldenEye": 10293,
+        "Heartbleed": 11
+      }
+    },
+    {
+      "file": "Thursday-WorkingHours-Afternoon-Infiltration.pcap_ISCX.csv",
+      "partition": "test",
+      "rows": 288602,
+      "malformed_rows": 0,
+      "duplicate_feature_column_mismatches": 0,
+      "nonnumeric_feature_values": 0,
+      "labels": {
+        "BENIGN": 288566,
+        "Infiltration": 36
+      }
+    },
+    {
+      "file": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+      "partition": "test",
+      "rows": 170366,
+      "malformed_rows": 0,
+      "duplicate_feature_column_mismatches": 0,
+      "nonnumeric_feature_values": 0,
+      "labels": {
+        "BENIGN": 456752,
+        "Infiltration": 36,
+        "Web Attack � Brute Force": 1507,
+        "Web Attack � XSS": 652,
+        "Web Attack � Sql Injection": 21
+      }
+    },
+    {
+      "file": "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+      "partition": "test",
+      "rows": 191033,
+      "malformed_rows": 0,
+      "duplicate_feature_column_mismatches": 0,
+      "nonnumeric_feature_values": 0,
+      "labels": {
+        "BENIGN": 645819,
+        "Infiltration": 36,
+        "Web Attack � Brute Force": 1507,
+        "Web Attack � XSS": 652,
+        "Web Attack � Sql Injection": 21,
+        "Bot": 1966
+      }
+    },
+    {
+      "file": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+      "partition": "test",
+      "rows": 286467,
+      "malformed_rows": 0,
+      "duplicate_feature_column_mismatches": 0,
+      "nonnumeric_feature_values": 0,
+      "labels": {
+        "BENIGN": 773356,
+        "Infiltration": 36,
+        "Web Attack � Brute Force": 1507,
+        "Web Attack � XSS": 652,
+        "Web Attack � Sql Injection": 21,
+        "Bot": 1966,
+        "PortScan": 158930
+      }
+    },
+    {
+      "file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "partition": "test",
+      "rows": 225745,
+      "malformed_rows": 0,
+      "duplicate_feature_column_mismatches": 0,
+      "nonnumeric_feature_values": 0,
+      "labels": {
+        "BENIGN": 871074,
+        "Infiltration": 36,
+        "Web Attack � Brute Force": 1507,
+        "Web Attack � XSS": 652,
+        "Web Attack � Sql Injection": 21,
+        "Bot": 1966,
+        "PortScan": 158930,
+        "DDoS": 128027
+      }
+    }
+  ],
+  "partitions": {
+    "train": {
+      "records": 975827,
+      "unique_feature_fingerprints": 924774,
+      "repeated_feature_rows": 51053,
+      "feature_fingerprints_with_conflicting_labels": 0,
+      "malformed_rows": 0,
+      "duplicate_column_mismatches": 0,
+      "nonnumeric_feature_values": 0,
+      "labels": {
+        "BENIGN": 961992,
+        "FTP-Patator": 7938,
+        "SSH-Patator": 5897
+      }
+    },
+    "validation": {
+      "records": 692703,
+      "unique_feature_fingerprints": 610746,
+      "repeated_feature_rows": 81957,
+      "feature_fingerprints_with_conflicting_labels": 48,
+      "malformed_rows": 0,
+      "duplicate_column_mismatches": 0,
+      "nonnumeric_feature_values": 0,
+      "labels": {
+        "BENIGN": 440031,
+        "DoS slowloris": 5796,
+        "DoS Slowhttptest": 5499,
+        "DoS Hulk": 231073,
+        "DoS GoldenEye": 10293,
+        "Heartbleed": 11
+      }
+    },
+    "test": {
+      "records": 1162213,
+      "unique_feature_fingerprints": 1018125,
+      "repeated_feature_rows": 144088,
+      "feature_fingerprints_with_conflicting_labels": 567,
+      "malformed_rows": 0,
+      "duplicate_column_mismatches": 0,
+      "nonnumeric_feature_values": 0,
+      "labels": {
+        "BENIGN": 871074,
+        "Infiltration": 36,
+        "Web Attack � Brute Force": 1507,
+        "Web Attack � XSS": 652,
+        "Web Attack � Sql Injection": 21,
+        "Bot": 1966,
+        "PortScan": 158930,
+        "DDoS": 128027
+      }
+    }
+  },
+  "cross_partition_comparisons": {
+    "train_to_validation": {
+      "shared_unique_feature_fingerprints": 8256,
+      "matched_records_in_later_partition": 21357,
+      "shared_fingerprints_with_label_conflict": 34
+    },
+    "train_to_test": {
+      "shared_unique_feature_fingerprints": 11869,
+      "matched_records_in_later_partition": 30416,
+      "shared_fingerprints_with_label_conflict": 0
+    },
+    "validation_to_test": {
+      "shared_unique_feature_fingerprints": 16512,
+      "matched_records_in_later_partition": 48709,
+      "shared_fingerprints_with_label_conflict": 67
+    }
+  },
+  "schema_columns": 79,
+  "feature_count": 77,
+  "original_dataset_modified": false,
+  "duration_seconds": 200.97,
+  "limitations": [
+    "Exact feature duplicates only; near-duplicates are not measured.",
+    "Fingerprint overlap does not establish causal or temporal leakage.",
+    "Capture day and attack family are confounded in this dataset.",
+    "This audit does not itself finalize the experimental protocol."
+  ]
+}

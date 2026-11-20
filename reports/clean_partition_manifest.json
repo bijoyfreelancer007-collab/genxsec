@@ -1,0 +1,71 @@
+{
+  "created_utc": "2026-11-09T09:04:04Z",
+  "source_unchanged": true,
+  "fingerprint_overlap_removed_from_validation_and_test": true,
+  "conflicting_fingerprints_excluded": true,
+  "nonfinite_features": "Converted to null; imputation not yet fitted",
+  "label_raw_preserved": true,
+  "canonical_label_mapping": {
+    "Web Attack � Brute Force": "Web Attack Brute Force",
+    "Web Attack � XSS": "Web Attack XSS",
+    "Web Attack � Sql Injection": "Web Attack Sql Injection"
+  },
+  "feature_count": 77,
+  "partitions": {
+    "train": {
+      "row_weighted_records": 975827,
+      "unique_fingerprint_records": 924774,
+      "labels": {
+        "BENIGN": 961992,
+        "FTP-Patator": 7938,
+        "SSH-Patator": 5897
+      },
+      "nonfinite_values_written_as_null": {
+        "Flow Bytes/s": 701,
+        "Flow Packets/s": 701
+      },
+      "row_parquet": "/home/bijoy/research/genxsec/data/clean_cross_day/train_rows.parquet",
+      "unique_parquet": "/home/bijoy/research/genxsec/data/clean_cross_day/train_unique.parquet"
+    },
+    "validation": {
+      "row_weighted_records": 670727,
+      "unique_fingerprint_records": 602449,
+      "labels": {
+        "BENIGN": 422809,
+        "DoS slowloris": 5795,
+        "DoS Slowhttptest": 5499,
+        "DoS Hulk": 226320,
+        "DoS GoldenEye": 10293,
+        "Heartbleed": 11
+      },
+      "nonfinite_values_written_as_null": {
+        "Flow Bytes/s": 897,
+        "Flow Packets/s": 897
+      },
+      "row_parquet": "/home/bijoy/research/genxsec/data/clean_cross_day/validation_rows.parquet",
+      "unique_parquet": "/home/bijoy/research/genxsec/data/clean_cross_day/validation_unique.parquet"
+    },
+    "test": {
+      "row_weighted_records": 1101293,
+      "unique_fingerprint_records": 993833,
+      "labels": {
+        "BENIGN": 811213,
+        "Infiltration": 36,
+        "Web Attack � Brute Force": 1507,
+        "Web Attack � XSS": 652,
+        "Web Attack � Sql Injection": 21,
+        "Bot": 1966,
+        "PortScan": 157877,
+        "DDoS": 128021
+      },
+      "nonfinite_values_written_as_null": {
+        "Flow Bytes/s": 779,
+        "Flow Packets/s": 779
+      },
+      "row_parquet": "/home/bijoy/research/genxsec/data/clean_cross_day/test_rows.parquet",
+      "unique_parquet": "/home/bijoy/research/genxsec/data/clean_cross_day/test_unique.parquet"
+    }
+  },
+  "duration_seconds": 540.33,
+  "next_step": "Fit imputation on training data only; then baseline model"
+}

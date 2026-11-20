@@ -1,0 +1,30 @@
+{
+  "test_type": "environment_smoke_test_only",
+  "numpy": "2.5.4",
+  "pandas": "3.1.1",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1",
+  "torch": "2.15.0+cpu",
+  "xgboost": "3.4.1",
+  "shap": "0.54.1",
+  "imbalanced-learn": "0.14.2",
+  "matplotlib": "3.11.2",
+  "scapy": "2.8.0",
+  "dpkt": "1.9.8",
+  "pyarrow": "26.0.1",
+  "pytorch_cpu_vae_smoke": "PASS",
+  "pytorch_device": "cpu",
+  "tiny_vae_loss": [
+    1.149577260017395,
+    1.1402024030685425,
+    1.1328809261322021,
+    1.128057837486267,
+    1.1103880405426025
+  ],
+  "xgboost_smoke": "PASS",
+  "shap_smoke": "PASS",
+  "shap_output_shape": [
+    8,
+    8
+  ]
+}

@@ -1,0 +1,904 @@
+{
+  "created_utc": "2026-11-09T05:28:37.584313+00:00",
+  "source_directory": "/home/bijoy/datasets/CIC-IDS-2017/MachineLearningCSV",
+  "total_rows": 2830743,
+  "source_files": [
+    {
+      "file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "rows": 225745,
+      "malformed_rows": 0,
+      "blank_labels": 0,
+      "duplicate_fwd_header_equal": 225745,
+      "duplicate_fwd_header_different": 0,
+      "labels": {
+        "BENIGN": 97718,
+        "DDoS": 128027
+      }
+    },
+    {
+      "file": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+      "rows": 286467,
+      "malformed_rows": 0,
+      "blank_labels": 0,
+      "duplicate_fwd_header_equal": 286467,
+      "duplicate_fwd_header_different": 0,
+      "labels": {
+        "BENIGN": 127537,
+        "PortScan": 158930
+      }
+    },
+    {
+      "file": "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+      "rows": 191033,
+      "malformed_rows": 0,
+      "blank_labels": 0,
+      "duplicate_fwd_header_equal": 191033,
+      "duplicate_fwd_header_different": 0,
+      "labels": {
+        "BENIGN": 189067,
+        "Bot": 1966
+      }
+    },
+    {
+      "file": "Monday-WorkingHours.pcap_ISCX.csv",
+      "rows": 529918,
+      "malformed_rows": 0,
+      "blank_labels": 0,
+      "duplicate_fwd_header_equal": 529918,
+      "duplicate_fwd_header_different": 0,
+      "labels": {
+        "BENIGN": 529918
+      }
+    },
+    {
+      "file": "Thursday-WorkingHours-Afternoon-Infiltration.pcap_ISCX.csv",
+      "rows": 288602,
+      "malformed_rows": 0,
+      "blank_labels": 0,
+      "duplicate_fwd_header_equal": 288602,
+      "duplicate_fwd_header_different": 0,
+      "labels": {
+        "BENIGN": 288566,
+        "Infiltration": 36
+      }
+    },
+    {
+      "file": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+      "rows": 170366,
+      "malformed_rows": 0,
+      "blank_labels": 0,
+      "duplicate_fwd_header_equal": 170366,
+      "duplicate_fwd_header_different": 0,
+      "labels": {
+        "BENIGN": 168186,
+        "Web Attack � Brute Force": 1507,
+        "Web Attack � XSS": 652,
+        "Web Attack � Sql Injection": 21
+      }
+    },
+    {
+      "file": "Tuesday-workingHours.pcap_ISCX.csv",
+      "rows": 445909,
+      "malformed_rows": 0,
+      "blank_labels": 0,
+      "duplicate_fwd_header_equal": 445909,
+      "duplicate_fwd_header_different": 0,
+      "labels": {
+        "BENIGN": 432074,
+        "FTP-Patator": 7938,
+        "SSH-Patator": 5897
+      }
+    },
+    {
+      "file": "Wednesday-workingHours.pcap_ISCX.csv",
+      "rows": 692703,
+      "malformed_rows": 0,
+      "blank_labels": 0,
+      "duplicate_fwd_header_equal": 692703,
+      "duplicate_fwd_header_different": 0,
+      "labels": {
+        "BENIGN": 440031,
+        "DoS slowloris": 5796,
+        "DoS Slowhttptest": 5499,
+        "DoS Hulk": 231073,
+        "DoS GoldenEye": 10293,
+        "Heartbleed": 11
+      }
+    }
+  ],
+  "combined_labels": {
+    "BENIGN": 2273097,
+    "DDoS": 128027,
+    "PortScan": 158930,
+    "Bot": 1966,
+    "Infiltration": 36,
+    "Web Attack � Brute Force": 1507,
+    "Web Attack � XSS": 652,
+    "Web Attack � Sql Injection": 21,
+    "FTP-Patator": 7938,
+    "SSH-Patator": 5897,
+    "DoS slowloris": 5796,
+    "DoS Slowhttptest": 5499,
+    "DoS Hulk": 231073,
+    "DoS GoldenEye": 10293,
+    "Heartbleed": 11
+  },
+  "header_columns": 79,
+  "feature_count_after_duplicate_removal": 77,
+  "schema_mismatch_files": [],
+  "feature_statistics": {
+    "Destination Port [column 0]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 65535.0
+    },
+    "Flow Duration [column 1]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": -13.0,
+      "maximum": 119999998.0
+    },
+    "Total Fwd Packets [column 2]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 1.0,
+      "maximum": 219759.0
+    },
+    "Total Backward Packets [column 3]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 291922.0
+    },
+    "Total Length of Fwd Packets [column 4]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 12900000.0
+    },
+    "Total Length of Bwd Packets [column 5]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 655453030.0
+    },
+    "Fwd Packet Length Max [column 6]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 24820.0
+    },
+    "Fwd Packet Length Min [column 7]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 2325.0
+    },
+    "Fwd Packet Length Mean [column 8]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 5940.857143
+    },
+    "Fwd Packet Length Std [column 9]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 7125.5968458437
+    },
+    "Bwd Packet Length Max [column 10]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 19530.0
+    },
+    "Bwd Packet Length Min [column 11]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 2896.0
+    },
+    "Bwd Packet Length Mean [column 12]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 5800.5
+    },
+    "Bwd Packet Length Std [column 13]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 8194.660487
+    },
+    "Flow Bytes/s [column 14]": {
+      "finite": 2827876,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 1358,
+      "positive_infinity": 1509,
+      "negative_infinity": 0,
+      "minimum": -261000000.0,
+      "maximum": 2071000000.0
+    },
+    "Flow Packets/s [column 15]": {
+      "finite": 2827876,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 2867,
+      "negative_infinity": 0,
+      "minimum": -2000000.0,
+      "maximum": 4000000.0
+    },
+    "Flow IAT Mean [column 16]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": -13.0,
+      "maximum": 120000000.0
+    },
+    "Flow IAT Std [column 17]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 84800261.5664079
+    },
+    "Flow IAT Max [column 18]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": -13.0,
+      "maximum": 120000000.0
+    },
+    "Flow IAT Min [column 19]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": -14.0,
+      "maximum": 120000000.0
+    },
+    "Fwd IAT Total [column 20]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 120000000.0
+    },
+    "Fwd IAT Mean [column 21]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 120000000.0
+    },
+    "Fwd IAT Std [column 22]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 84602929.2769822
+    },
+    "Fwd IAT Max [column 23]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 120000000.0
+    },
+    "Fwd IAT Min [column 24]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": -12.0,
+      "maximum": 120000000.0
+    },
+    "Bwd IAT Total [column 25]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 120000000.0
+    },
+    "Bwd IAT Mean [column 26]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 120000000.0
+    },
+    "Bwd IAT Std [column 27]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 84418013.7826341
+    },
+    "Bwd IAT Max [column 28]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 120000000.0
+    },
+    "Bwd IAT Min [column 29]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 120000000.0
+    },
+    "Fwd PSH Flags [column 30]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "Bwd PSH Flags [column 31]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 0.0
+    },
+    "Fwd URG Flags [column 32]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "Bwd URG Flags [column 33]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 0.0
+    },
+    "Fwd Header Length [column 34]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": -32212234632.0,
+      "maximum": 4644908.0
+    },
+    "Bwd Header Length [column 35]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": -1073741320.0,
+      "maximum": 5838440.0
+    },
+    "Fwd Packets/s [column 36]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 3000000.0
+    },
+    "Bwd Packets/s [column 37]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 2000000.0
+    },
+    "Min Packet Length [column 38]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 1448.0
+    },
+    "Max Packet Length [column 39]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 24820.0
+    },
+    "Packet Length Mean [column 40]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 3337.142857
+    },
+    "Packet Length Std [column 41]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 4731.522394
+    },
+    "Packet Length Variance [column 42]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 22400000.0
+    },
+    "FIN Flag Count [column 43]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "SYN Flag Count [column 44]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "RST Flag Count [column 45]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "PSH Flag Count [column 46]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "ACK Flag Count [column 47]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "URG Flag Count [column 48]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "CWE Flag Count [column 49]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "ECE Flag Count [column 50]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "Down/Up Ratio [column 51]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 156.0
+    },
+    "Average Packet Size [column 52]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 3893.333333
+    },
+    "Avg Fwd Segment Size [column 53]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 5940.857143
+    },
+    "Avg Bwd Segment Size [column 54]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 5800.5
+    },
+    "Fwd Avg Bytes/Bulk [column 56]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 0.0
+    },
+    "Fwd Avg Packets/Bulk [column 57]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 0.0
+    },
+    "Fwd Avg Bulk Rate [column 58]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 0.0
+    },
+    "Bwd Avg Bytes/Bulk [column 59]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 0.0
+    },
+    "Bwd Avg Packets/Bulk [column 60]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 0.0
+    },
+    "Bwd Avg Bulk Rate [column 61]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 0.0
+    },
+    "Subflow Fwd Packets [column 62]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 1.0,
+      "maximum": 219759.0
+    },
+    "Subflow Fwd Bytes [column 63]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 12870338.0
+    },
+    "Subflow Bwd Packets [column 64]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 291922.0
+    },
+    "Subflow Bwd Bytes [column 65]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 655453030.0
+    },
+    "Init_Win_bytes_forward [column 66]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": -1.0,
+      "maximum": 65535.0
+    },
+    "Init_Win_bytes_backward [column 67]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": -1.0,
+      "maximum": 65535.0
+    },
+    "act_data_pkt_fwd [column 68]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 213557.0
+    },
+    "min_seg_size_forward [column 69]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": -536870661.0,
+      "maximum": 138.0
+    },
+    "Active Mean [column 70]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 110000000.0
+    },
+    "Active Std [column 71]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 74200000.0
+    },
+    "Active Max [column 72]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 110000000.0
+    },
+    "Active Min [column 73]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 110000000.0
+    },
+    "Idle Mean [column 74]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 120000000.0
+    },
+    "Idle Std [column 75]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 76900000.0
+    },
+    "Idle Max [column 76]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 120000000.0
+    },
+    "Idle Min [column 77]": {
+      "finite": 2830743,
+      "blank": 0,
+      "nonnumeric": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "minimum": 0.0,
+      "maximum": 120000000.0
+    }
+  },
+  "source_files_unchanged": true,
+  "audit_duration_seconds": 248.32,
+  "research_note": "Data quality audit only; no training or test results."
+}

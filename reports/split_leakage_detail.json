@@ -1,0 +1,233 @@
+{
+  "created_utc": "2026-11-09T06:24:03Z",
+  "fingerprint": "BLAKE2b-160 over canonical numeric 77-feature values",
+  "partitions": {
+    "train": {
+      "unique_fingerprints": 924774,
+      "multiclass_conflicting_fingerprints": 0,
+      "binary_conflicting_fingerprints": 0,
+      "multiclass_conflict_pairs": [],
+      "records": 975827,
+      "labels": {
+        "BENIGN": 961992,
+        "FTP-Patator": 7938,
+        "SSH-Patator": 5897
+      }
+    },
+    "validation": {
+      "unique_fingerprints": 610746,
+      "multiclass_conflicting_fingerprints": 48,
+      "binary_conflicting_fingerprints": 48,
+      "multiclass_conflict_pairs": [
+        {
+          "label_a": "BENIGN",
+          "label_b": "DoS Hulk",
+          "fingerprints": 47
+        },
+        {
+          "label_a": "BENIGN",
+          "label_b": "DoS slowloris",
+          "fingerprints": 1
+        }
+      ],
+      "records": 692703,
+      "labels": {
+        "BENIGN": 440031,
+        "DoS slowloris": 5796,
+        "DoS Slowhttptest": 5499,
+        "DoS Hulk": 231073,
+        "DoS GoldenEye": 10293,
+        "Heartbleed": 11
+      }
+    },
+    "test": {
+      "unique_fingerprints": 1018125,
+      "multiclass_conflicting_fingerprints": 567,
+      "binary_conflicting_fingerprints": 567,
+      "multiclass_conflict_pairs": [
+        {
+          "label_a": "BENIGN",
+          "label_b": "PortScan",
+          "fingerprints": 564
+        },
+        {
+          "label_a": "BENIGN",
+          "label_b": "DDoS",
+          "fingerprints": 3
+        }
+      ],
+      "records": 1162213,
+      "labels": {
+        "BENIGN": 871074,
+        "Infiltration": 36,
+        "Web Attack � Brute Force": 1507,
+        "Web Attack � XSS": 652,
+        "Web Attack � Sql Injection": 21,
+        "Bot": 1966,
+        "PortScan": 158930,
+        "DDoS": 128027
+      }
+    }
+  },
+  "overlap_clean_partition_counts": {
+    "validation": {
+      "original_records": 692703,
+      "overlap_records_removed": 21357,
+      "binary_clean_records_by_label": {
+        "BENIGN": 422809,
+        "DoS GoldenEye": 10293,
+        "DoS Hulk": 226320,
+        "DoS Slowhttptest": 5499,
+        "DoS slowloris": 5795,
+        "Heartbleed": 11
+      },
+      "multiclass_clean_records_by_label": {
+        "BENIGN": 422809,
+        "DoS GoldenEye": 10293,
+        "DoS Hulk": 226320,
+        "DoS Slowhttptest": 5499,
+        "DoS slowloris": 5795,
+        "Heartbleed": 11
+      },
+      "binary_clean_total": 670727,
+      "multiclass_clean_total": 670727
+    },
+    "test": {
+      "original_records": 1162213,
+      "overlap_records_removed": 59293,
+      "binary_clean_records_by_label": {
+        "BENIGN": 811213,
+        "Bot": 1966,
+        "DDoS": 128021,
+        "Infiltration": 36,
+        "PortScan": 157877,
+        "Web Attack � Brute Force": 1507,
+        "Web Attack � Sql Injection": 21,
+        "Web Attack � XSS": 652
+      },
+      "multiclass_clean_records_by_label": {
+        "BENIGN": 811213,
+        "Bot": 1966,
+        "DDoS": 128021,
+        "Infiltration": 36,
+        "PortScan": 157877,
+        "Web Attack � Brute Force": 1507,
+        "Web Attack � Sql Injection": 21,
+        "Web Attack � XSS": 652
+      },
+      "binary_clean_total": 1101293,
+      "multiclass_clean_total": 1101293
+    }
+  },
+  "cross_partition_label_conflict_pairs": {
+    "train_to_validation": [
+      {
+        "earlier_label": "BENIGN",
+        "later_label": "DoS Hulk",
+        "earlier_binary": "BENIGN",
+        "later_binary": "ATTACK",
+        "unique_conflicting_fingerprints": 34
+      }
+    ],
+    "train_to_test": [],
+    "validation_to_test": [
+      {
+        "earlier_label": "DoS Hulk",
+        "later_label": "BENIGN",
+        "earlier_binary": "ATTACK",
+        "later_binary": "BENIGN",
+        "unique_conflicting_fingerprints": 66
+      },
+      {
+        "earlier_label": "DoS slowloris",
+        "later_label": "BENIGN",
+        "earlier_binary": "ATTACK",
+        "later_binary": "BENIGN",
+        "unique_conflicting_fingerprints": 1
+      }
+    ]
+  },
+  "files": [
+    {
+      "file": "Monday-WorkingHours.pcap_ISCX.csv",
+      "partition": "train",
+      "rows": 529918,
+      "labels": {
+        "BENIGN": 529918
+      }
+    },
+    {
+      "file": "Tuesday-workingHours.pcap_ISCX.csv",
+      "partition": "train",
+      "rows": 445909,
+      "labels": {
+        "BENIGN": 432074,
+        "FTP-Patator": 7938,
+        "SSH-Patator": 5897
+      }
+    },
+    {
+      "file": "Wednesday-workingHours.pcap_ISCX.csv",
+      "partition": "validation",
+      "rows": 692703,
+      "labels": {
+        "BENIGN": 440031,
+        "DoS slowloris": 5796,
+        "DoS Slowhttptest": 5499,
+        "DoS Hulk": 231073,
+        "DoS GoldenEye": 10293,
+        "Heartbleed": 11
+      }
+    },
+    {
+      "file": "Thursday-WorkingHours-Afternoon-Infiltration.pcap_ISCX.csv",
+      "partition": "test",
+      "rows": 288602,
+      "labels": {
+        "BENIGN": 288566,
+        "Infiltration": 36
+      }
+    },
+    {
+      "file": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+      "partition": "test",
+      "rows": 170366,
+      "labels": {
+        "BENIGN": 168186,
+        "Web Attack � Brute Force": 1507,
+        "Web Attack � XSS": 652,
+        "Web Attack � Sql Injection": 21
+      }
+    },
+    {
+      "file": "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+      "partition": "test",
+      "rows": 191033,
+      "labels": {
+        "BENIGN": 189067,
+        "Bot": 1966
+      }
+    },
+    {
+      "file": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+      "partition": "test",
+      "rows": 286467,
+      "labels": {
+        "BENIGN": 127537,
+        "PortScan": 158930
+      }
+    },
+    {
+      "file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "partition": "test",
+      "rows": 225745,
+      "labels": {
+        "BENIGN": 97718,
+        "DDoS": 128027
+      }
+    }
+  ],
+  "source_files_modified": false,
+  "duration_seconds": 175.51,
+  "interpretation_note": "Binary-clean excludes fingerprints with BENIGN/ATTACK disagreement. Multiclass-clean excludes fingerprints with any class disagreement. Rows overlapping earlier partitions are excluded from validation/test."
+}
