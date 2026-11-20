@@ -1,0 +1,42 @@
+strategy,variant,family,outcome,sample_count
+rows,baseline,BENIGN,FP,64
+rows,baseline,BENIGN,TN,64
+rows,baseline,DoS GoldenEye,FN,64
+rows,baseline,DoS Hulk,FN,64
+rows,baseline,DoS Hulk,TP,64
+rows,baseline,DoS Slowhttptest,FN,64
+rows,baseline,DoS Slowhttptest,TP,64
+rows,baseline,DoS slowloris,FN,64
+rows,baseline,DoS slowloris,TP,64
+rows,baseline,Heartbleed,FN,11
+rows,no_port,BENIGN,FP,64
+rows,no_port,BENIGN,TN,64
+rows,no_port,DoS GoldenEye,FN,64
+rows,no_port,DoS Hulk,FN,64
+rows,no_port,DoS Hulk,TP,64
+rows,no_port,DoS Slowhttptest,FN,64
+rows,no_port,DoS Slowhttptest,TP,64
+rows,no_port,DoS slowloris,FN,64
+rows,no_port,DoS slowloris,TP,64
+rows,no_port,Heartbleed,FN,11
+unique,baseline,BENIGN,FP,64
+unique,baseline,BENIGN,TN,64
+unique,baseline,DoS GoldenEye,FN,64
+unique,baseline,DoS Hulk,FN,64
+unique,baseline,DoS Hulk,TP,64
+unique,baseline,DoS Slowhttptest,FN,64
+unique,baseline,DoS Slowhttptest,TP,64
+unique,baseline,DoS slowloris,FN,64
+unique,baseline,DoS slowloris,TP,64
+unique,baseline,Heartbleed,FN,11
+unique,no_port,BENIGN,FP,64
+unique,no_port,BENIGN,TN,64
+unique,no_port,DoS GoldenEye,FN,64
+unique,no_port,DoS GoldenEye,TP,64
+unique,no_port,DoS Hulk,FN,64
+unique,no_port,DoS Hulk,TP,64
+unique,no_port,DoS Slowhttptest,FN,64
+unique,no_port,DoS Slowhttptest,TP,64
+unique,no_port,DoS slowloris,FN,64
+unique,no_port,DoS slowloris,TP,64
+unique,no_port,Heartbleed,FN,11

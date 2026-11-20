@@ -1,0 +1,42 @@
+========== FULL-POPULATION SHAP CENSUS V1 ==========
+Run: /home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z
+Output: /home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/targeted_composite_shap_v2/full_population_shap_census_v1
+Batch size: 5000
+
+========== LOAD MODEL ==========
+Total model rounds: 300
+Rounds used: 251
+Features: 76
+Destination Port excluded: PASS
+
+========== LOAD PREDICTION REFERENCE ==========
+Source rows: 602449
+Source row groups: 61
+Prediction rows: 602449
+Threshold: 0.00028314735391177237
+
+========== STREAM SHAP CONTRIBUTIONS ==========
+Batch 1: rows 0:5000; processed=5000/602449; max_additivity=1.526e-05; max_prediction_error=0.000e+00
+Batch 10: rows 45000:50000; processed=50000/602449; max_additivity=1.526e-05; max_prediction_error=0.000e+00
+Batch 20: rows 95000:100000; processed=100000/602449; max_additivity=1.526e-05; max_prediction_error=0.000e+00
+Batch 30: rows 145000:150000; processed=150000/602449; max_additivity=1.526e-05; max_prediction_error=0.000e+00
+Batch 40: rows 195000:200000; processed=200000/602449; max_additivity=1.526e-05; max_prediction_error=0.000e+00
+Batch 50: rows 245000:250000; processed=250000/602449; max_additivity=1.526e-05; max_prediction_error=0.000e+00
+Batch 60: rows 295000:300000; processed=300000/602449; max_additivity=1.526e-05; max_prediction_error=0.000e+00
+Batch 70: rows 345000:350000; processed=350000/602449; max_additivity=1.526e-05; max_prediction_error=0.000e+00
+Batch 80: rows 395000:400000; processed=400000/602449; max_additivity=1.526e-05; max_prediction_error=0.000e+00
+Batch 90: rows 445000:450000; processed=450000/602449; max_additivity=1.526e-05; max_prediction_error=0.000e+00
+Batch 100: rows 495000:500000; processed=500000/602449; max_additivity=1.526e-05; max_prediction_error=0.000e+00
+Batch 110: rows 545000:550000; processed=550000/602449; max_additivity=1.526e-05; max_prediction_error=0.000e+00
+Batch 120: rows 595000:600000; processed=600000/602449; max_additivity=1.526e-05; max_prediction_error=0.000e+00
+Batch 121: rows 600000:602449; processed=602449/602449; max_additivity=1.526e-05; max_prediction_error=0.000e+00
+
+========== VERIFY WRITTEN PARQUET ==========
+Output: /home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/targeted_composite_shap_v2/full_population_shap_census_v1/full_population_shap.parquet
+Report: /home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/targeted_composite_shap_v2/full_population_shap_census_v1/extraction_report.json
+Rows: 602449
+Batches: 121
+Maximum additivity residual: 1.52587890625e-05
+Maximum prediction alignment error: 0.0
+TEST PARTITION ACCESSED: NO
+MODEL RETRAINED: NO

@@ -1,0 +1,69 @@
+{
+  "schema_version": "2.0",
+  "created_utc": "2026-11-09T19:19:04.828121+00:00",
+  "purpose": "Reproducible outcome- and composite-stratified SHAP sample",
+  "source_partition": "validation_unique",
+  "source_rows": 602449,
+  "prediction_rows": 602449,
+  "test_partition_accessed": false,
+  "model_retrained": false,
+  "shap_extracted": false,
+  "threshold": 0.00028314735391177237,
+  "threshold_note": "No-Port Unique validation threshold previously selected at target 1% validation FPR; not an independent test threshold.",
+  "sample_limit_per_stratum": 64,
+  "root_seed": 20261111,
+  "seed_derivation": "SHA-256 of compact UTF-8 JSON [root_seed,label,outcome,pattern]; first 8 digest bytes interpreted big-endian and masked to 63 bits.",
+  "rng": "numpy.random.Generator(numpy.random.PCG64(stratum_seed))",
+  "selection": "Candidate row indices are np.flatnonzero(mask); choice(size=min(64,population_n), replace=False); selected indices sorted ascending.",
+  "stratum_order": "Pandas groupby sorted by label, outcome, composite boolean; each stratum seed is independently derived, so iteration order does not affect its selection.",
+  "strata": 19,
+  "sampled_rows": 1054,
+  "composite_definition": [
+    "Total Length of Fwd Packets == 0",
+    "Total Length of Bwd Packets == 0",
+    "Total Fwd Packets > 0",
+    "Total Backward Packets == 0",
+    "Flow Bytes/s == 0",
+    "Flow Packets/s > 0",
+    "Fwd Packet Length Max == 0",
+    "Bwd Packet Length Max == 0",
+    "Destination Port == 80",
+    "ACK Flag Count == 1",
+    "SYN Flag Count == 0",
+    "FIN Flag Count == 0",
+    "RST Flag Count == 0",
+    "PSH Flag Count == 0"
+  ],
+  "interpretation_note": "Destination Port is used only to define the descriptive composite subgroup. It is excluded from this No-Port model.",
+  "numpy_version": "2.5.4",
+  "pandas_version": "3.1.1",
+  "python_version": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "script_path": "/home/bijoy/research/genxsec/scripts/build_targeted_composite_shap_manifest_v2.py",
+  "script_sha256": "6c554ab3e0fd924c55aba76f25b429ffab417a3163fdd516d82648fc202ec518",
+  "input_files": {
+    "validation_unique": {
+      "path": "/home/bijoy/research/genxsec/data/clean_cross_day/validation_unique.parquet",
+      "size_bytes": 87200142,
+      "mtime_ns": 1794214890140238564
+    },
+    "validation_unique_predictions": {
+      "path": "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/validation_unique_best_iteration.parquet",
+      "size_bytes": 1441824,
+      "mtime_ns": 1794244151277054185
+    }
+  },
+  "previous_artifacts_sha256_before_and_after": {
+    "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/targeted_composite_shap_manifest.parquet": "228a0366930a2e06d565babb540c27473699af8c1c5f1069d6ae18c533f4b137",
+    "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/targeted_composite_shap_strata.csv": "868ff0d7a0e1528056a98817460cc5ebb54fb02ed94143a8b65712004382c8a1",
+    "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/targeted_composite_shap.parquet": "33095e7cbfbafb84619df6f4fe64d2ffc9bacf1b745098d7c7e6bdaf0ccf8d3e",
+    "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/targeted_composite_shap_report.json": "6338e35c8e396cef20c549683a950ba16339365f82c28d40c9383da2e1428956"
+  },
+  "new_artifacts_sha256": {
+    "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/targeted_composite_shap_v2/manifest.parquet": "030ec0ff35a47dd8a245234cd2f8703a323ddb86c5efc16c746496ceb9a9cb73",
+    "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/targeted_composite_shap_v2/strata_summary.csv": "010ec5e0260d413aa7379c79e34dced53e873976faf710ab387906b1e8cfd70d"
+  },
+  "outputs": {
+    "manifest": "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/targeted_composite_shap_v2/manifest.parquet",
+    "summary": "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/targeted_composite_shap_v2/strata_summary.csv"
+  }
+}

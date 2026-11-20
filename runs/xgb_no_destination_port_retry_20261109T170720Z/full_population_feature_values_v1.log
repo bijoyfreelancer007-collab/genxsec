@@ -1,0 +1,12 @@
+========== LOAD SOURCE AND PREDICTIONS ==========
+Rows: 602449
+Features: 76
+Composite rows: 11321
+Comparable pairs: 8
+
+========== OUTPUT ==========
+Feature-value contrasts: 608
+CSV: /home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/targeted_composite_shap_v2/full_population_shap_census_v1/feature_value_analysis_v1/composite_feature_value_distribution_deltas.csv
+Test partition accessed: NO
+Model retrained: NO
+FEATURE-VALUE ANALYSIS V1: PASS

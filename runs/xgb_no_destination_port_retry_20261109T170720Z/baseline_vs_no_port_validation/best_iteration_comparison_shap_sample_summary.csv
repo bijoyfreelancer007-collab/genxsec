@@ -1,0 +1,49 @@
+strategy,variant,family,outcome,available,selected
+rows,baseline,BENIGN,FP,3873,64
+rows,baseline,BENIGN,TN,404892,64
+rows,baseline,DoS GoldenEye,TP,0,0
+rows,baseline,DoS GoldenEye,FN,10286,64
+rows,baseline,DoS Hulk,TP,605,64
+rows,baseline,DoS Hulk,FN,172170,64
+rows,baseline,DoS Slowhttptest,TP,484,64
+rows,baseline,DoS Slowhttptest,FN,4744,64
+rows,baseline,DoS slowloris,TP,343,64
+rows,baseline,DoS slowloris,FN,5041,64
+rows,baseline,Heartbleed,TP,0,0
+rows,baseline,Heartbleed,FN,11,11
+rows,no_port,BENIGN,FP,4058,64
+rows,no_port,BENIGN,TN,404707,64
+rows,no_port,DoS GoldenEye,TP,0,0
+rows,no_port,DoS GoldenEye,FN,10286,64
+rows,no_port,DoS Hulk,TP,3510,64
+rows,no_port,DoS Hulk,FN,169265,64
+rows,no_port,DoS Slowhttptest,TP,280,64
+rows,no_port,DoS Slowhttptest,FN,4948,64
+rows,no_port,DoS slowloris,TP,1511,64
+rows,no_port,DoS slowloris,FN,3873,64
+rows,no_port,Heartbleed,TP,0,0
+rows,no_port,Heartbleed,FN,11,11
+unique,baseline,BENIGN,FP,3750,64
+unique,baseline,BENIGN,TN,405015,64
+unique,baseline,DoS GoldenEye,TP,0,0
+unique,baseline,DoS GoldenEye,FN,10286,64
+unique,baseline,DoS Hulk,TP,252,64
+unique,baseline,DoS Hulk,FN,172523,64
+unique,baseline,DoS Slowhttptest,TP,566,64
+unique,baseline,DoS Slowhttptest,FN,4662,64
+unique,baseline,DoS slowloris,TP,1401,64
+unique,baseline,DoS slowloris,FN,3983,64
+unique,baseline,Heartbleed,TP,0,0
+unique,baseline,Heartbleed,FN,11,11
+unique,no_port,BENIGN,FP,4082,64
+unique,no_port,BENIGN,TN,404683,64
+unique,no_port,DoS GoldenEye,TP,228,64
+unique,no_port,DoS GoldenEye,FN,10058,64
+unique,no_port,DoS Hulk,TP,4116,64
+unique,no_port,DoS Hulk,FN,168659,64
+unique,no_port,DoS Slowhttptest,TP,551,64
+unique,no_port,DoS Slowhttptest,FN,4677,64
+unique,no_port,DoS slowloris,TP,3124,64
+unique,no_port,DoS slowloris,FN,2260,64
+unique,no_port,Heartbleed,TP,0,0
+unique,no_port,Heartbleed,FN,11,11

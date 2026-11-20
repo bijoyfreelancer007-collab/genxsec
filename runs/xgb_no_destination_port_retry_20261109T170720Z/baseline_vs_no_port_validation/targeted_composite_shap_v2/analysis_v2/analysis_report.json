@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "created_utc": "2026-11-09T20:17:16.715312+00:00",
+  "purpose": "Descriptive SHAP comparison between composite and non-composite samples within the same label and outcome",
+  "source_partition": "validation_unique",
+  "sample_rows": 1054,
+  "strata": 19,
+  "feature_count": 76,
+  "comparison_groups": 8,
+  "feature_contrast_rows": 608,
+  "root_seed": 20261111,
+  "threshold": 0.00028314735391177237,
+  "threshold_note": "No-Port Unique validation threshold previously selected at target 1% validation FPR; not an independent test threshold.",
+  "model_retrained": false,
+  "test_partition_accessed": false,
+  "shap_interpretation": "SHAP contributions are in raw-margin/log-odds space. Mean absolute SHAP describes attribution magnitude; mean signed SHAP describes average direction.",
+  "comparison_method": "For each label/outcome pair containing both patterns, compute separate sample means and composite-minus-non-composite differences for each feature.",
+  "limitations": [
+    "The sample is outcome- and composite-stratified, not population-representative.",
+    "Comparisons are descriptive and conditioned on the model outcome (TP, FN, FP, TN).",
+    "Composite TP samples for Slowhttptest and slowloris contain only 11 and 8 rows.",
+    "No composite sample exists in some label/outcome cells; those cells are not compared.",
+    "No p-values, confidence claims, or causal claims are produced.",
+    "SHAP attribution differences do not establish causal feature effects.",
+    "Destination Port is used to define the composite subgroup but is excluded from the No-Port model.",
+    "All analyses use validation data; no independent test evaluation is performed."
+  ],
+  "input_sha256": {
+    "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/targeted_composite_shap_v2/manifest.parquet": "030ec0ff35a47dd8a245234cd2f8703a323ddb86c5efc16c746496ceb9a9cb73",
+    "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/targeted_composite_shap_v2/shap_values.parquet": "6ad99e21f181bdc5fc063794706115dbfc31ea5455d1a36055cb00a001d0e72a",
+    "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/targeted_composite_shap_v2/sampling_metadata.json": "00a4a44b4a51bd63750532f93bdaaca1a4af6342ed440b8e47b33e4d109fcc95"
+  },
+  "outputs": {
+    "group_feature_summary": "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/targeted_composite_shap_v2/analysis_v2/group_feature_summary.csv",
+    "composite_vs_noncomposite_feature_deltas": "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/targeted_composite_shap_v2/analysis_v2/composite_vs_noncomposite_feature_deltas.csv",
+    "comparison_overview": "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/targeted_composite_shap_v2/analysis_v2/comparison_overview.csv",
+    "top10_features_per_stratum": "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/targeted_composite_shap_v2/analysis_v2/top10_features_per_stratum.csv",
+    "top10_composite_magnitude_shifts": "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/targeted_composite_shap_v2/analysis_v2/top10_composite_magnitude_shifts.csv"
+  }
+}

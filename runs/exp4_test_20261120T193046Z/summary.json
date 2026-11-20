@@ -1,0 +1,70 @@
+{
+  "created_utc": "2026-11-20T19:31:31.030995+00:00",
+  "test_rows": 993833,
+  "test_attack": 222400,
+  "ae_run": "exp2_ae_benign_20261120T175319Z",
+  "xgb_val_run": "exp1_smote_cross_day_20261120T173154Z",
+  "ae_threshold_from_val": 0.0172476414591074,
+  "xgb_threshold_from_val": 3.936997018172406e-06,
+  "results": {
+    "ae": {
+      "tag": "ae",
+      "roc_auc": 0.9227989488475278,
+      "average_precision": 0.6171786775801439,
+      "at_val_threshold": {
+        "tag": "val_threshold",
+        "threshold": 0.0172476414591074,
+        "tp": 200552,
+        "fp": 95238,
+        "tn": 676195,
+        "fn": 21848,
+        "precision": 0.6780215693566382,
+        "recall": 0.9017625899280576,
+        "f1": 0.7740481290646288,
+        "fpr": 0.12345595793801925
+      },
+      "at_test_5pct_fpr": {
+        "tag": "test_5pct_fpr",
+        "threshold": 0.09967516362667084,
+        "tp": 76029,
+        "fp": 38572,
+        "tn": 732861,
+        "fn": 146371,
+        "precision": 0.6634235303356865,
+        "recall": 0.3418570143884892,
+        "f1": 0.45120934359245224,
+        "fpr": 0.05000045370109912
+      }
+    },
+    "xgb": {
+      "tag": "xgb",
+      "roc_auc": 0.698654024597566,
+      "average_precision": 0.34510362092349295,
+      "at_val_threshold": {
+        "tag": "val_threshold",
+        "threshold": 3.936997018172406e-06,
+        "tp": 9180,
+        "fp": 31944,
+        "tn": 739489,
+        "fn": 213220,
+        "precision": 0.22322731251823752,
+        "recall": 0.041276978417266186,
+        "f1": 0.06967107360240433,
+        "fpr": 0.041408651172558084
+      },
+      "at_test_5pct_fpr": {
+        "tag": "test_5pct_fpr",
+        "threshold": 3.405746156204259e-06,
+        "tp": 12455,
+        "fp": 38573,
+        "tn": 732860,
+        "fn": 209945,
+        "precision": 0.2440816806459199,
+        "recall": 0.056002697841726616,
+        "f1": 0.09110259373582807,
+        "fpr": 0.05000174998995376
+      }
+    }
+  },
+  "note": "Test partition opened once. Numbers frozen. Do not re-run for tuning."
+}

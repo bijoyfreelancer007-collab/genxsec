@@ -1,0 +1,50 @@
+{
+  "experiment": "full_population_shap_census_analysis_v1",
+  "created_utc": "2026-11-09T21:18:52.897912+00:00",
+  "input": "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/targeted_composite_shap_v2/full_population_shap_census_v1/full_population_shap.parquet",
+  "input_sha256": "c9ea96212ef375b6cb668c8f7bcbeff739af4d52dc6226e99f11022e98c7f200",
+  "validation_population_rows": 602449,
+  "shap_features": 76,
+  "group_count": 19,
+  "composite_rows": 11321,
+  "non_composite_rows": 591128,
+  "group_feature_statistics": 1444,
+  "composite_noncomposite_contrasts": 608,
+  "score_distribution_groups": 19,
+  "top10_records": 190,
+  "quantile_method": "NumPy linear interpolation over all group values",
+  "standard_deviation": "population standard deviation (ddof=0)",
+  "contrast_definition": "composite minus non-composite, within label/outcome",
+  "inference": "Descriptive full-population census of validation_unique only; no sampling confidence intervals or significance tests",
+  "limitations": [
+    "The census covers validation_unique, not the independent test partition.",
+    "TP/FN/FP/TN groups are conditional on the validation-selected threshold.",
+    "SHAP values explain this fitted model, not causal feature effects.",
+    "Composite status is a descriptive subgroup definition and includes Destination Port, which is excluded from the No-Port model.",
+    "The findings do not remove model-training, dataset, threshold-selection, or external-generalization uncertainty."
+  ],
+  "test_partition_accessed": false,
+  "model_retrained": false,
+  "files": {
+    "feature_group_population_stats.csv": {
+      "rows": 1444,
+      "sha256": "fbbed210d77b3fba274d906703644e1b5d9122ba0ab85ca245cdbbf121ce3c4d"
+    },
+    "composite_noncomposite_population_deltas.csv": {
+      "rows": 608,
+      "sha256": "c1ffac20d15326eeeadf70ba87a0ca8cc8971751781e723dd677e3f7affaa758"
+    },
+    "group_score_distribution.csv": {
+      "rows": 19,
+      "sha256": "f4e4f3df8ef76c09431ec92e9d3684e45441fcdf02b7f4e07059a3446a4c4df5"
+    },
+    "top10_features_per_group.csv": {
+      "rows": 190,
+      "sha256": "ec55de8c31954659ca895ef7d935eb433f73afc93997ea1fb0e15641d355e2a6"
+    },
+    "overall_population_feature_ranking.csv": {
+      "rows": 76,
+      "sha256": "b26d5ebaa1250f18cb3fcb6a1f83b60f791d038d634b56bf016f6dcd64d9a7dd"
+    }
+  }
+}

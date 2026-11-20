@@ -1,0 +1,38 @@
+{
+  "rows_baseline": {
+    "sample_count": 587,
+    "feature_count": 77,
+    "best_rounds": 147,
+    "max_additive_residual": 7.392431143671274e-06,
+    "mean_additive_residual": 2.2401246307857532e-06,
+    "max_probability_alignment_error": 0.0,
+    "output": "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/best_iteration_shap_rows_baseline.parquet"
+  },
+  "rows_no_port": {
+    "sample_count": 587,
+    "feature_count": 76,
+    "best_rounds": 56,
+    "max_additive_residual": 1.8136706785298884e-06,
+    "mean_additive_residual": 4.6787679432238333e-07,
+    "max_probability_alignment_error": 0.0,
+    "output": "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/best_iteration_shap_rows_no_port.parquet"
+  },
+  "unique_baseline": {
+    "sample_count": 587,
+    "feature_count": 77,
+    "best_rounds": 146,
+    "max_additive_residual": 5.508099093276542e-06,
+    "mean_additive_residual": 1.4151828447081151e-06,
+    "max_probability_alignment_error": 0.0,
+    "output": "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/best_iteration_shap_unique_baseline.parquet"
+  },
+  "unique_no_port": {
+    "sample_count": 651,
+    "feature_count": 76,
+    "best_rounds": 251,
+    "max_additive_residual": 9.202020009979606e-06,
+    "mean_additive_residual": 2.112000107338878e-06,
+    "max_probability_alignment_error": 0.0,
+    "output": "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/best_iteration_shap_unique_no_port.parquet"
+  }
+}

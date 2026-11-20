@@ -1,0 +1,148 @@
+{
+  "experiment": "full_population_shap_census_v1",
+  "created_utc": "2026-11-09T21:08:49.408879+00:00",
+  "validation_rows": 602449,
+  "processed_rows": 602449,
+  "batch_size": 5000,
+  "batch_count": 121,
+  "model": "no_port_unique",
+  "model_total_rounds": 300,
+  "model_rounds_used": 251,
+  "feature_count": 76,
+  "destination_port_in_model": false,
+  "threshold": 0.00028314735391177237,
+  "method": "XGBoost native pred_contribs",
+  "contribution_columns": 76,
+  "max_abs_additivity_residual": 1.52587890625e-05,
+  "mean_abs_additivity_residual": 3.891815039616812e-06,
+  "max_abs_probability_alignment_error": 7.178836258781018e-08,
+  "max_abs_saved_prediction_error": 0.0,
+  "all_contributions_finite": true,
+  "group_population_counts": [
+    {
+      "label": "BENIGN",
+      "outcome": "FP",
+      "pattern": "COMPOSITE",
+      "population_n": 196
+    },
+    {
+      "label": "BENIGN",
+      "outcome": "FP",
+      "pattern": "NON_COMPOSITE",
+      "population_n": 3886
+    },
+    {
+      "label": "BENIGN",
+      "outcome": "TN",
+      "pattern": "COMPOSITE",
+      "population_n": 1392
+    },
+    {
+      "label": "BENIGN",
+      "outcome": "TN",
+      "pattern": "NON_COMPOSITE",
+      "population_n": 403291
+    },
+    {
+      "label": "DoS GoldenEye",
+      "outcome": "FN",
+      "pattern": "COMPOSITE",
+      "population_n": 2497
+    },
+    {
+      "label": "DoS GoldenEye",
+      "outcome": "FN",
+      "pattern": "NON_COMPOSITE",
+      "population_n": 7561
+    },
+    {
+      "label": "DoS GoldenEye",
+      "outcome": "TP",
+      "pattern": "COMPOSITE",
+      "population_n": 73
+    },
+    {
+      "label": "DoS GoldenEye",
+      "outcome": "TP",
+      "pattern": "NON_COMPOSITE",
+      "population_n": 155
+    },
+    {
+      "label": "DoS Hulk",
+      "outcome": "FN",
+      "pattern": "COMPOSITE",
+      "population_n": 3904
+    },
+    {
+      "label": "DoS Hulk",
+      "outcome": "FN",
+      "pattern": "NON_COMPOSITE",
+      "population_n": 164755
+    },
+    {
+      "label": "DoS Hulk",
+      "outcome": "TP",
+      "pattern": "COMPOSITE",
+      "population_n": 3240
+    },
+    {
+      "label": "DoS Hulk",
+      "outcome": "TP",
+      "pattern": "NON_COMPOSITE",
+      "population_n": 876
+    },
+    {
+      "label": "DoS Slowhttptest",
+      "outcome": "FN",
+      "pattern": "NON_COMPOSITE",
+      "population_n": 4677
+    },
+    {
+      "label": "DoS Slowhttptest",
+      "outcome": "TP",
+      "pattern": "COMPOSITE",
+      "population_n": 11
+    },
+    {
+      "label": "DoS Slowhttptest",
+      "outcome": "TP",
+      "pattern": "NON_COMPOSITE",
+      "population_n": 540
+    },
+    {
+      "label": "DoS slowloris",
+      "outcome": "FN",
+      "pattern": "NON_COMPOSITE",
+      "population_n": 2260
+    },
+    {
+      "label": "DoS slowloris",
+      "outcome": "TP",
+      "pattern": "COMPOSITE",
+      "population_n": 8
+    },
+    {
+      "label": "DoS slowloris",
+      "outcome": "TP",
+      "pattern": "NON_COMPOSITE",
+      "population_n": 3116
+    },
+    {
+      "label": "Heartbleed",
+      "outcome": "FN",
+      "pattern": "NON_COMPOSITE",
+      "population_n": 11
+    }
+  ],
+  "source_sha256": "073d0c09271af1f0a51f1662d4357703f35403d2925c5e56415e9e9009d79046",
+  "prediction_sha256": "9fb084d163e0b123ad68433e03e5abd0dd8181200645bdd819b56c24d54c1232",
+  "model_sha256": "0b7731f5f2ae77e81463718bce6a13313c1c281694dc7cd103632fd6f1d45bac",
+  "output_rows": 602449,
+  "output_row_groups": 121,
+  "output_columns": 84,
+  "test_partition_accessed": false,
+  "model_retrained": false,
+  "output": "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/targeted_composite_shap_v2/full_population_shap_census_v1/full_population_shap.parquet",
+  "script_path": "/home/bijoy/research/genxsec/scripts/extract_full_population_shap_census_v1.py",
+  "script_sha256": "3c6efb53ab308c8c2675f9796628b50b73ad9a7b578d0765ed56f2a7f0790716"
+}

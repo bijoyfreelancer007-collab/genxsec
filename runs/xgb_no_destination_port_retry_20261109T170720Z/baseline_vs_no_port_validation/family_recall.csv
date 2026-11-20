@@ -1,0 +1,61 @@
+strategy,variant,target_fpr,family,samples,detected,missed,recall
+rows,baseline,0.001,DoS GoldenEye,10286,0,10286,0.0
+rows,baseline,0.001,DoS Hulk,172775,113,172662,0.0006540298075531761
+rows,baseline,0.001,DoS Slowhttptest,5228,123,5105,0.023527161438408568
+rows,baseline,0.001,DoS slowloris,5384,146,5238,0.02711738484398217
+rows,baseline,0.001,Heartbleed,11,0,11,0.0
+rows,baseline,0.01,DoS GoldenEye,10286,0,10286,0.0
+rows,baseline,0.01,DoS Hulk,172775,605,172170,0.0035016640138908987
+rows,baseline,0.01,DoS Slowhttptest,5228,484,4744,0.09257842387146137
+rows,baseline,0.01,DoS slowloris,5384,343,5041,0.06370728083209509
+rows,baseline,0.01,Heartbleed,11,0,11,0.0
+rows,baseline,0.05,DoS GoldenEye,10286,87,10199,0.00845809838615594
+rows,baseline,0.05,DoS Hulk,172775,5177,167598,0.029963825784980466
+rows,baseline,0.05,DoS Slowhttptest,5228,4673,555,0.893840856924254
+rows,baseline,0.05,DoS slowloris,5384,5097,287,0.9466939078751857
+rows,baseline,0.05,Heartbleed,11,0,11,0.0
+rows,no_port,0.001,DoS GoldenEye,10286,0,10286,0.0
+rows,no_port,0.001,DoS Hulk,172775,532,172243,0.0030791491824627404
+rows,no_port,0.001,DoS Slowhttptest,5228,278,4950,0.0531752104055088
+rows,no_port,0.001,DoS slowloris,5384,1496,3888,0.27786032689450224
+rows,no_port,0.001,Heartbleed,11,0,11,0.0
+rows,no_port,0.01,DoS GoldenEye,10286,0,10286,0.0
+rows,no_port,0.01,DoS Hulk,172775,3510,169265,0.020315439154970336
+rows,no_port,0.01,DoS Slowhttptest,5228,280,4948,0.05355776587605203
+rows,no_port,0.01,DoS slowloris,5384,1511,3873,0.28064635958395245
+rows,no_port,0.01,Heartbleed,11,0,11,0.0
+rows,no_port,0.05,DoS GoldenEye,10286,110,10176,0.010694147384794867
+rows,no_port,0.05,DoS Hulk,172775,6615,166160,0.038286789176674864
+rows,no_port,0.05,DoS Slowhttptest,5228,1375,3853,0.2630068859984698
+rows,no_port,0.05,DoS slowloris,5384,1825,3559,0.33896731054977713
+rows,no_port,0.05,Heartbleed,11,6,5,0.5454545454545454
+unique,baseline,0.001,DoS GoldenEye,10286,0,10286,0.0
+unique,baseline,0.001,DoS Hulk,172775,165,172610,0.0009549992765156997
+unique,baseline,0.001,DoS Slowhttptest,5228,146,5082,0.0279265493496557
+unique,baseline,0.001,DoS slowloris,5384,156,5228,0.02897473997028232
+unique,baseline,0.001,Heartbleed,11,0,11,0.0
+unique,baseline,0.01,DoS GoldenEye,10286,0,10286,0.0
+unique,baseline,0.01,DoS Hulk,172775,252,172523,0.001458544349587614
+unique,baseline,0.01,DoS Slowhttptest,5228,566,4662,0.10826319816373374
+unique,baseline,0.01,DoS slowloris,5384,1401,3983,0.26021545319465084
+unique,baseline,0.01,Heartbleed,11,0,11,0.0
+unique,baseline,0.05,DoS GoldenEye,10286,2979,7307,0.28961695508458096
+unique,baseline,0.05,DoS Hulk,172775,4953,167822,0.028667341918680363
+unique,baseline,0.05,DoS Slowhttptest,5228,4486,742,0.8580719204284621
+unique,baseline,0.05,DoS slowloris,5384,4758,626,0.8837295690936107
+unique,baseline,0.05,Heartbleed,11,0,11,0.0
+unique,no_port,0.001,DoS GoldenEye,10286,0,10286,0.0
+unique,no_port,0.001,DoS Hulk,172775,411,172364,0.002378816379684561
+unique,no_port,0.001,DoS Slowhttptest,5228,300,4928,0.057383320581484314
+unique,no_port,0.001,DoS slowloris,5384,1372,4012,0.25482912332838037
+unique,no_port,0.001,Heartbleed,11,0,11,0.0
+unique,no_port,0.01,DoS GoldenEye,10286,228,10058,0.02216605094302936
+unique,no_port,0.01,DoS Hulk,172775,4116,168659,0.02382289104326436
+unique,no_port,0.01,DoS Slowhttptest,5228,551,4677,0.10539403213465953
+unique,no_port,0.01,DoS slowloris,5384,3124,2260,0.5802377414561665
+unique,no_port,0.01,Heartbleed,11,0,11,0.0
+unique,no_port,0.05,DoS GoldenEye,10286,4436,5850,0.431265798172273
+unique,no_port,0.05,DoS Hulk,172775,11256,161519,0.06514831428158009
+unique,no_port,0.05,DoS Slowhttptest,5228,4984,244,0.9533282325937261
+unique,no_port,0.05,DoS slowloris,5384,4988,396,0.9264487369985142
+unique,no_port,0.05,Heartbleed,11,1,10,0.09090909090909091

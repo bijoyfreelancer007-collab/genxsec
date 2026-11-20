@@ -1,0 +1,16 @@
+{
+  "rows": {
+    "sample_count": 587,
+    "feature_count": 77,
+    "max_additive_residual": 1.239776611328125e-05,
+    "mean_additive_residual": 2.7810085612145485e-06,
+    "output": "/home/bijoy/research/genxsec/runs/xgb_baseline_20261109T093951Z/posthoc_best_iteration_audit/family_shap_rows.parquet"
+  },
+  "unique": {
+    "sample_count": 587,
+    "feature_count": 77,
+    "max_additive_residual": 1.239776611328125e-05,
+    "mean_additive_residual": 2.594985289761098e-06,
+    "output": "/home/bijoy/research/genxsec/runs/xgb_baseline_20261109T093951Z/posthoc_best_iteration_audit/family_shap_unique.parquet"
+  }
+}

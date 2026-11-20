@@ -1,0 +1,118 @@
+{
+  "rows": {
+    "samples": 587,
+    "features": 77,
+    "groups": [
+      {
+        "family": "BENIGN",
+        "outcome": "FP",
+        "sample_count": 64
+      },
+      {
+        "family": "BENIGN",
+        "outcome": "TN",
+        "sample_count": 64
+      },
+      {
+        "family": "DoS GoldenEye",
+        "outcome": "FN",
+        "sample_count": 64
+      },
+      {
+        "family": "DoS Hulk",
+        "outcome": "FN",
+        "sample_count": 64
+      },
+      {
+        "family": "DoS Hulk",
+        "outcome": "TP",
+        "sample_count": 64
+      },
+      {
+        "family": "DoS Slowhttptest",
+        "outcome": "FN",
+        "sample_count": 64
+      },
+      {
+        "family": "DoS Slowhttptest",
+        "outcome": "TP",
+        "sample_count": 64
+      },
+      {
+        "family": "DoS slowloris",
+        "outcome": "FN",
+        "sample_count": 64
+      },
+      {
+        "family": "DoS slowloris",
+        "outcome": "TP",
+        "sample_count": 64
+      },
+      {
+        "family": "Heartbleed",
+        "outcome": "FN",
+        "sample_count": 11
+      }
+    ],
+    "top10_csv": "/home/bijoy/research/genxsec/runs/xgb_baseline_20261109T093951Z/posthoc_best_iteration_audit/family_shap_top10_rows.csv",
+    "comparison_csv": "/home/bijoy/research/genxsec/runs/xgb_baseline_20261109T093951Z/posthoc_best_iteration_audit/family_shap_comparisons_rows.csv"
+  },
+  "unique": {
+    "samples": 587,
+    "features": 77,
+    "groups": [
+      {
+        "family": "BENIGN",
+        "outcome": "FP",
+        "sample_count": 64
+      },
+      {
+        "family": "BENIGN",
+        "outcome": "TN",
+        "sample_count": 64
+      },
+      {
+        "family": "DoS GoldenEye",
+        "outcome": "FN",
+        "sample_count": 64
+      },
+      {
+        "family": "DoS Hulk",
+        "outcome": "FN",
+        "sample_count": 64
+      },
+      {
+        "family": "DoS Hulk",
+        "outcome": "TP",
+        "sample_count": 64
+      },
+      {
+        "family": "DoS Slowhttptest",
+        "outcome": "FN",
+        "sample_count": 64
+      },
+      {
+        "family": "DoS Slowhttptest",
+        "outcome": "TP",
+        "sample_count": 64
+      },
+      {
+        "family": "DoS slowloris",
+        "outcome": "FN",
+        "sample_count": 64
+      },
+      {
+        "family": "DoS slowloris",
+        "outcome": "TP",
+        "sample_count": 64
+      },
+      {
+        "family": "Heartbleed",
+        "outcome": "FN",
+        "sample_count": 11
+      }
+    ],
+    "top10_csv": "/home/bijoy/research/genxsec/runs/xgb_baseline_20261109T093951Z/posthoc_best_iteration_audit/family_shap_top10_unique.csv",
+    "comparison_csv": "/home/bijoy/research/genxsec/runs/xgb_baseline_20261109T093951Z/posthoc_best_iteration_audit/family_shap_comparisons_unique.csv"
+  }
+}

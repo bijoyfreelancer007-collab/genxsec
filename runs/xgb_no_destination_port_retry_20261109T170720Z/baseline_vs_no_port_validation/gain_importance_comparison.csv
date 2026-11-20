@@ -1,0 +1,61 @@
+strategy,variant,rank,feature,gain,gain_share
+rows,baseline,1,Destination Port,61501.36328125,61.27622911717315
+rows,baseline,2,min_seg_size_forward,10242.787109375,10.205291984215892
+rows,baseline,3,Average Packet Size,8204.8720703125,8.17483701228525
+rows,baseline,4,Fwd Packet Length Min,6351.1083984375,6.327859296239475
+rows,baseline,5,Init_Win_bytes_forward,4550.4052734375,4.533747891669208
+rows,baseline,6,Bwd Packet Length Min,2135.565673828125,2.127748143172588
+rows,baseline,7,Init_Win_bytes_backward,1517.97509765625,1.5124183418956099
+rows,baseline,8,Flow Bytes/s,555.39990234375,0.5533667849286009
+rows,baseline,9,Bwd Packet Length Mean,502.930908203125,0.501089860727658
+rows,baseline,10,Total Fwd Packets,478.72174072265625,0.47696931422065925
+rows,baseline,11,Min Packet Length,339.0779724121094,0.3378367310508932
+rows,baseline,12,Flow Packets/s,333.9445495605469,0.33272209979679906
+rows,baseline,13,Flow IAT Mean,328.2592468261719,0.32705760889179397
+rows,baseline,14,Flow IAT Min,323.77777099609375,0.3225925381178155
+rows,baseline,15,Fwd Header Length,304.0747375488281,0.30296163032319023
+rows,no_port,1,min_seg_size_forward,27076.388671875,21.64166984709552
+rows,no_port,2,Average Packet Size,17437.275390625,13.937300192059084
+rows,no_port,3,Min Packet Length,13507.755859375,10.796505997397485
+rows,no_port,4,Bwd Packet Length Mean,10742.12109375,8.585983935514227
+rows,no_port,5,Init_Win_bytes_forward,8151.98583984375,6.515735472779322
+rows,no_port,6,Bwd Packet Length Min,7599.5146484375,6.0741551989348626
+rows,no_port,7,Packet Length Variance,6696.7646484375,5.352603381547962
+rows,no_port,8,Fwd Packet Length Min,5188.84619140625,4.147351314926917
+rows,no_port,9,Avg Bwd Segment Size,4375.06591796875,3.496911397726766
+rows,no_port,10,Init_Win_bytes_backward,3403.959716796875,2.720723699769131
+rows,no_port,11,Down/Up Ratio,2133.188720703125,1.7050193278898658
+rows,no_port,12,SYN Flag Count,2056.77587890625,1.6439439195595054
+rows,no_port,13,Flow IAT Min,1743.755126953125,1.393752069710055
+rows,no_port,14,Fwd Header Length,1701.7552490234375,1.3601823236561152
+rows,no_port,15,Bwd Packets/s,1184.7716064453125,0.9469666084951675
+unique,baseline,1,SYN Flag Count,83847.1640625,36.58528893372015
+unique,baseline,2,Destination Port,55759.6640625,24.32978435684626
+unique,baseline,3,Fwd PSH Flags,25195.171875,10.993486220887826
+unique,baseline,4,Bwd Header Length,21355.396484375,9.318065308596863
+unique,baseline,5,Total Backward Packets,12860.2421875,5.611348713435262
+unique,baseline,6,Total Length of Fwd Packets,9000.1884765625,3.9270796997682016
+unique,baseline,7,Packet Length Variance,5199.92333984375,2.26889841711966
+unique,baseline,8,Packet Length Std,3107.6845703125,1.355985490874774
+unique,baseline,9,Avg Bwd Segment Size,2382.89794921875,1.0397371329906113
+unique,baseline,10,Subflow Fwd Bytes,1418.2503662109375,0.6188295097196694
+unique,baseline,11,URG Flag Count,1113.517578125,0.48586452247941136
+unique,baseline,12,Subflow Fwd Packets,800.9671020507812,0.34948841958553684
+unique,baseline,13,min_seg_size_forward,786.1652221679688,0.34302987017209147
+unique,baseline,14,Bwd IAT Max,753.4205322265625,0.3287422796978513
+unique,baseline,15,Min Packet Length,425.3463439941406,0.18559266811132236
+unique,no_port,1,SYN Flag Count,39755.82421875,19.486515673731443
+unique,no_port,2,Bwd Header Length,22583.302734375,11.06931855510295
+unique,no_port,3,Fwd PSH Flags,22575.826171875,11.065653880675871
+unique,no_port,4,Subflow Fwd Bytes,20008.029296875,9.807035425771671
+unique,no_port,5,Fwd Packet Length Std,18755.5859375,9.193144061864006
+unique,no_port,6,Total Length of Fwd Packets,14326.7724609375,7.022339030827431
+unique,no_port,7,Subflow Bwd Packets,14253.884765625,6.986612763166269
+unique,no_port,8,Total Backward Packets,13877.6142578125,6.80218189568615
+unique,no_port,9,Packet Length Variance,10395.9501953125,5.095626877451216
+unique,no_port,10,Packet Length Std,5486.66748046875,2.6893174511090177
+unique,no_port,11,Average Packet Size,4878.7333984375,2.3913355264251286
+unique,no_port,12,Bwd Packet Length Mean,3109.489990234375,1.5241320390846207
+unique,no_port,13,Avg Bwd Segment Size,1547.420166015625,0.7584757179978215
+unique,no_port,14,Bwd Packets/s,1514.525634765625,0.7423522993194368
+unique,no_port,15,Bwd Packet Length Min,1356.6153564453125,0.6649517882244913

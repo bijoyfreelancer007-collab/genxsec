@@ -1,0 +1,15 @@
+{
+  "models": [
+    "rows_baseline",
+    "rows_no_port",
+    "unique_baseline",
+    "unique_no_port"
+  ],
+  "group_count": 41,
+  "comparison_count": 17,
+  "group_top10_csv": "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/best_iteration_shap_group_top10.csv",
+  "outcome_comparisons_csv": "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/best_iteration_shap_outcome_comparisons.csv",
+  "group_counts_csv": "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/best_iteration_shap_group_counts.csv",
+  "interpretation_units": "raw-margin SHAP",
+  "test_opened": false
+}

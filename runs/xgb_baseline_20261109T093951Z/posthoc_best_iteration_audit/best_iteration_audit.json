@@ -1,0 +1,275 @@
+{
+  "validation_records": 602449,
+  "validation_positive_records": 193684,
+  "validation_benign_records": 408765,
+  "validation_attack_prevalence": 0.3214944335537116,
+  "test_opened": false,
+  "models": {
+    "rows": {
+      "best_iteration_zero_based": 146,
+      "best_iteration_rounds": 147,
+      "best_xgboost_aucpr": 0.5423572594161369,
+      "best_iteration_logloss": 3.474526012176459,
+      "last_iteration_aucpr": 0.42179046439791473,
+      "last_iteration_logloss": 4.08403510976988,
+      "total_rounds": 300,
+      "operating_points": {},
+      "best_iteration": {
+        "rounds_used": 147,
+        "ROC_AUC": 0.8221457505180179,
+        "average_precision": 0.5710711057710831,
+        "threshold_0.5": {
+          "threshold": 0.5,
+          "TP": 0,
+          "FP": 1,
+          "TN": 408764,
+          "FN": 193684,
+          "precision": 0.0,
+          "recall": 0.0,
+          "FPR": 2.4463934045233814e-06,
+          "FNR": 1.0,
+          "F1": 0.0
+        },
+        "FPR_targets": {
+          "0.001": {
+            "threshold": 0.0006503062904812396,
+            "TP": 382,
+            "FP": 400,
+            "TN": 408365,
+            "FN": 193302,
+            "precision": 0.4884910485933504,
+            "recall": 0.0019722847524834266,
+            "FPR": 0.0009785573618093526,
+            "FNR": 0.9980277152475165,
+            "F1": 0.003928707331872924,
+            "target_FPR": 0.001,
+            "allowed_FP": 408
+          },
+          "0.01": {
+            "threshold": 0.000175369787029922,
+            "TP": 1432,
+            "FP": 3873,
+            "TN": 404892,
+            "FN": 192252,
+            "precision": 0.2699340245051838,
+            "recall": 0.007393486297267714,
+            "FPR": 0.009474881655719056,
+            "FNR": 0.9926065137027323,
+            "F1": 0.014392755378438005,
+            "target_FPR": 0.01,
+            "allowed_FP": 4087
+          },
+          "0.05": {
+            "threshold": 3.944955096812919e-05,
+            "TP": 15034,
+            "FP": 20155,
+            "TN": 388610,
+            "FN": 178650,
+            "precision": 0.42723578390974454,
+            "recall": 0.07762128002313046,
+            "FPR": 0.049307059068168756,
+            "FNR": 0.9223787199768695,
+            "F1": 0.13137416820682213,
+            "target_FPR": 0.05,
+            "allowed_FP": 20438
+          }
+        }
+      },
+      "best_iteration_predictions": "/home/bijoy/research/genxsec/runs/xgb_baseline_20261109T093951Z/posthoc_best_iteration_audit/validation_rows_best_iteration.parquet",
+      "final_300_rounds": {
+        "rounds_used": 300,
+        "ROC_AUC": 0.6995370525915771,
+        "average_precision": 0.43304338659892117,
+        "threshold_0.5": {
+          "threshold": 0.5,
+          "TP": 0,
+          "FP": 1,
+          "TN": 408764,
+          "FN": 193684,
+          "precision": 0.0,
+          "recall": 0.0,
+          "FPR": 2.4463934045233814e-06,
+          "FNR": 1.0,
+          "F1": 0.0
+        },
+        "FPR_targets": {
+          "0.001": {
+            "threshold": 0.0005276056472212076,
+            "TP": 125,
+            "FP": 398,
+            "TN": 408367,
+            "FN": 193559,
+            "precision": 0.2390057361376673,
+            "recall": 0.0006453811362838438,
+            "FPR": 0.0009736645750003058,
+            "FNR": 0.9993546188637161,
+            "F1": 0.001287286246118832,
+            "target_FPR": 0.001,
+            "allowed_FP": 408
+          },
+          "0.01": {
+            "threshold": 6.16153993178159e-05,
+            "TP": 1649,
+            "FP": 4086,
+            "TN": 404679,
+            "FN": 192035,
+            "precision": 0.28753269398430686,
+            "recall": 0.008513867949856467,
+            "FPR": 0.009995963450882536,
+            "FNR": 0.9914861320501436,
+            "F1": 0.016538043014958453,
+            "target_FPR": 0.01,
+            "allowed_FP": 4087
+          },
+          "0.05": {
+            "threshold": 1.1432830433477648e-05,
+            "TP": 15198,
+            "FP": 20437,
+            "TN": 388328,
+            "FN": 178486,
+            "precision": 0.426490809597306,
+            "recall": 0.07846802007393486,
+            "FPR": 0.049996942008244345,
+            "FNR": 0.9215319799260652,
+            "F1": 0.1325489819857927,
+            "target_FPR": 0.05,
+            "allowed_FP": 20438
+          }
+        }
+      }
+    },
+    "unique": {
+      "best_iteration_zero_based": 145,
+      "best_iteration_rounds": 146,
+      "best_xgboost_aucpr": 0.5136678517032351,
+      "best_iteration_logloss": 3.482716361554888,
+      "last_iteration_aucpr": 0.4156236196291834,
+      "last_iteration_logloss": 4.092928855126016,
+      "total_rounds": 300,
+      "operating_points": {},
+      "best_iteration": {
+        "rounds_used": 146,
+        "ROC_AUC": 0.786466606200922,
+        "average_precision": 0.5435838641047002,
+        "threshold_0.5": {
+          "threshold": 0.5,
+          "TP": 0,
+          "FP": 3,
+          "TN": 408762,
+          "FN": 193684,
+          "precision": 0.0,
+          "recall": 0.0,
+          "FPR": 7.339180213570144e-06,
+          "FNR": 1.0,
+          "F1": 0.0
+        },
+        "FPR_targets": {
+          "0.001": {
+            "threshold": 0.0011533634969964623,
+            "TP": 467,
+            "FP": 406,
+            "TN": 408359,
+            "FN": 193217,
+            "precision": 0.5349369988545246,
+            "recall": 0.0024111439251564403,
+            "FPR": 0.000993235722236493,
+            "FNR": 0.9975888560748436,
+            "F1": 0.004800649681070329,
+            "target_FPR": 0.001,
+            "allowed_FP": 408
+          },
+          "0.01": {
+            "threshold": 0.00016372351092286408,
+            "TP": 2219,
+            "FP": 3750,
+            "TN": 405015,
+            "FN": 191465,
+            "precision": 0.37175406265706146,
+            "recall": 0.011456805931310795,
+            "FPR": 0.00917397526696268,
+            "FNR": 0.9885431940686892,
+            "F1": 0.022228566562986777,
+            "target_FPR": 0.01,
+            "allowed_FP": 4087
+          },
+          "0.05": {
+            "threshold": 4.04216734750662e-05,
+            "TP": 17176,
+            "FP": 18640,
+            "TN": 390125,
+            "FN": 176508,
+            "precision": 0.4795622068349341,
+            "recall": 0.0886805311744904,
+            "FPR": 0.045600773060315826,
+            "FNR": 0.9113194688255096,
+            "F1": 0.14968191721132898,
+            "target_FPR": 0.05,
+            "allowed_FP": 20438
+          }
+        }
+      },
+      "best_iteration_predictions": "/home/bijoy/research/genxsec/runs/xgb_baseline_20261109T093951Z/posthoc_best_iteration_audit/validation_unique_best_iteration.parquet",
+      "final_300_rounds": {
+        "rounds_used": 300,
+        "ROC_AUC": 0.6823113267090304,
+        "average_precision": 0.4240653618973783,
+        "threshold_0.5": {
+          "threshold": 0.5,
+          "TP": 0,
+          "FP": 2,
+          "TN": 408763,
+          "FN": 193684,
+          "precision": 0.0,
+          "recall": 0.0,
+          "FPR": 4.892786809046763e-06,
+          "FNR": 1.0,
+          "F1": 0.0
+        },
+        "FPR_targets": {
+          "0.001": {
+            "threshold": 0.0009365055011585355,
+            "TP": 353,
+            "FP": 396,
+            "TN": 408369,
+            "FN": 193331,
+            "precision": 0.4712950600801068,
+            "recall": 0.0018225563288655749,
+            "FPR": 0.000968771788191259,
+            "FNR": 0.9981774436711345,
+            "F1": 0.0036310708573133164,
+            "target_FPR": 0.001,
+            "allowed_FP": 408
+          },
+          "0.01": {
+            "threshold": 8.660125604365021e-05,
+            "TP": 3929,
+            "FP": 3953,
+            "TN": 404812,
+            "FN": 189755,
+            "precision": 0.4984775437706166,
+            "recall": 0.020285619875673778,
+            "FPR": 0.009670593128080926,
+            "FNR": 0.9797143801243262,
+            "F1": 0.038984749412103226,
+            "target_FPR": 0.01,
+            "allowed_FP": 4087
+          },
+          "0.05": {
+            "threshold": 1.1416758752602618e-05,
+            "TP": 17201,
+            "FP": 20438,
+            "TN": 388327,
+            "FN": 176483,
+            "precision": 0.4569993889316932,
+            "recall": 0.08880960740174718,
+            "FPR": 0.049999388401648866,
+            "FNR": 0.9111903925982529,
+            "F1": 0.14871845860549968,
+            "target_FPR": 0.05,
+            "allowed_FP": 20438
+          }
+        }
+      }
+    }
+  }
+}

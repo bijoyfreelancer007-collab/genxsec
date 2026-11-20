@@ -1,0 +1,25 @@
+{
+  "baseline_run": "/home/bijoy/research/genxsec/runs/xgb_baseline_20261109T093951Z",
+  "no_port_run": "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z",
+  "validation_rows": 602449,
+  "families": [
+    "DoS GoldenEye",
+    "DoS Hulk",
+    "DoS Slowhttptest",
+    "DoS slowloris",
+    "Heartbleed"
+  ],
+  "targets": [
+    0.001,
+    0.01,
+    0.05
+  ],
+  "test_opened": false,
+  "label_alignment_verified": true,
+  "artifacts": {
+    "global_metrics": "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/global_metrics.csv",
+    "family_recall": "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/family_recall.csv",
+    "benign_port_fpr": "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/benign_port_fpr.csv",
+    "family_ranking_metrics": "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/family_ranking_metrics.csv"
+  }
+}

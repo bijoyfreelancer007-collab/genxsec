@@ -1,0 +1,33 @@
+{
+  "experiment": "full_population_feature_value_analysis_v1",
+  "created_utc": "2026-11-09T21:23:04.214479+00:00",
+  "source": "/home/bijoy/research/genxsec/data/clean_cross_day/validation_unique.parquet",
+  "source_sha256": "073d0c09271af1f0a51f1662d4357703f35403d2925c5e56415e9e9009d79046",
+  "prediction_sha256": "9fb084d163e0b123ad68433e03e5abd0dd8181200645bdd819b56c24d54c1232",
+  "model_sha256": "0b7731f5f2ae77e81463718bce6a13313c1c281694dc7cd103632fd6f1d45bac",
+  "threshold": 0.00028314735391177237,
+  "population_rows": 602449,
+  "features": 76,
+  "composite_rows": 11321,
+  "non_composite_rows": 591128,
+  "comparable_label_outcome_pairs": 8,
+  "feature_value_contrasts": 608,
+  "statistics": [
+    "finite count",
+    "missing/non-finite count",
+    "mean",
+    "population std",
+    "P05",
+    "Q25",
+    "median",
+    "Q75",
+    "P95",
+    "IQR",
+    "zero fraction"
+  ],
+  "delta_definition": "composite minus non-composite",
+  "inference": "descriptive full-population validation census; no tests",
+  "test_partition_accessed": false,
+  "model_retrained": false,
+  "output_sha256": "b7b7a4742036d6cd28d6cb494e2207a8e48c3b3dbff8518d8343c03c510d5ccb"
+}

@@ -1,0 +1,29 @@
+{
+  "created_utc": "2026-11-20T21:45:15.251433+00:00",
+  "variants": {
+    "V0_full": [],
+    "V5_drop_dst_port": [
+      "Destination Port"
+    ]
+  },
+  "results": {
+    "V0_full": {
+      "tag": "V0_full",
+      "n_features": 77,
+      "roc_auc": 0.9725287478652922,
+      "average_precision": 0.9395679522043944,
+      "f1_at_5pct_fpr": 0.8808034769246048,
+      "recall": 0.8700460543978852,
+      "precision": 0.8918302434997063
+    },
+    "V5_drop_dst_port": {
+      "tag": "V5_drop_dst_port",
+      "n_features": 76,
+      "roc_auc": 0.9788053284565281,
+      "average_precision": 0.9620742221836703,
+      "f1_at_5pct_fpr": 0.892874777991205,
+      "recall": 0.8915862952024948,
+      "precision": 0.8941669902912621
+    }
+  }
+}

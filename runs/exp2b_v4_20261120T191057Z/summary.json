@@ -1,0 +1,38 @@
+{
+  "created_utc": "2026-11-20T19:20:23.097334+00:00",
+  "shap_top5": [
+    "Max Packet Length",
+    "Min Packet Length",
+    "Bwd Packet Length Std",
+    "Fwd IAT Std",
+    "Packet Length Mean"
+  ],
+  "results": {
+    "V0_full": {
+      "tag": "V0_full",
+      "n_features": 77,
+      "dropped": [],
+      "roc_auc": 0.9761048520297616,
+      "average_precision": 0.9499428799441524,
+      "f1_at_5pct_fpr": 0.8806718384074942,
+      "recall": 0.869813717188823,
+      "precision": 0.8918044762529909
+    },
+    "V4_drop_shap_top5": {
+      "tag": "V4_drop_shap_top5",
+      "n_features": 72,
+      "dropped": [
+        "Max Packet Length",
+        "Min Packet Length",
+        "Bwd Packet Length Std",
+        "Fwd IAT Std",
+        "Packet Length Mean"
+      ],
+      "roc_auc": 0.9756736992666131,
+      "average_precision": 0.958215043615802,
+      "f1_at_5pct_fpr": 0.8917860719562972,
+      "recall": 0.889624336548192,
+      "precision": 0.8939583387377105
+    }
+  }
+}

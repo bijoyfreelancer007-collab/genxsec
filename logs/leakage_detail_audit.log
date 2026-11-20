@@ -1,0 +1,119 @@
+
+SCANNING train: Monday-WorkingHours.pcap_ISCX.csv
+  Rows: 200,000
+  Rows: 400,000
+FINISHED: 529,918 rows
+
+SCANNING train: Tuesday-workingHours.pcap_ISCX.csv
+  Rows: 200,000
+  Rows: 400,000
+FINISHED: 445,909 rows
+
+SCANNING validation: Wednesday-workingHours.pcap_ISCX.csv
+  Rows: 200,000
+  Rows: 400,000
+  Rows: 600,000
+FINISHED: 692,703 rows
+
+SCANNING test: Thursday-WorkingHours-Afternoon-Infiltration.pcap_ISCX.csv
+  Rows: 200,000
+FINISHED: 288,602 rows
+
+SCANNING test: Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+FINISHED: 170,366 rows
+
+SCANNING test: Friday-WorkingHours-Morning.pcap_ISCX.csv
+FINISHED: 191,033 rows
+
+SCANNING test: Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+  Rows: 200,000
+FINISHED: 286,467 rows
+
+SCANNING test: Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+  Rows: 200,000
+FINISHED: 225,745 rows
+
+========== CLEAN SPLIT COUNTS ==========
+{
+  "validation": {
+    "original_records": 692703,
+    "overlap_records_removed": 21357,
+    "binary_clean_records_by_label": {
+      "BENIGN": 422809,
+      "DoS GoldenEye": 10293,
+      "DoS Hulk": 226320,
+      "DoS Slowhttptest": 5499,
+      "DoS slowloris": 5795,
+      "Heartbleed": 11
+    },
+    "multiclass_clean_records_by_label": {
+      "BENIGN": 422809,
+      "DoS GoldenEye": 10293,
+      "DoS Hulk": 226320,
+      "DoS Slowhttptest": 5499,
+      "DoS slowloris": 5795,
+      "Heartbleed": 11
+    },
+    "binary_clean_total": 670727,
+    "multiclass_clean_total": 670727
+  },
+  "test": {
+    "original_records": 1162213,
+    "overlap_records_removed": 59293,
+    "binary_clean_records_by_label": {
+      "BENIGN": 811213,
+      "Bot": 1966,
+      "DDoS": 128021,
+      "Infiltration": 36,
+      "PortScan": 157877,
+      "Web Attack � Brute Force": 1507,
+      "Web Attack � Sql Injection": 21,
+      "Web Attack � XSS": 652
+    },
+    "multiclass_clean_records_by_label": {
+      "BENIGN": 811213,
+      "Bot": 1966,
+      "DDoS": 128021,
+      "Infiltration": 36,
+      "PortScan": 157877,
+      "Web Attack � Brute Force": 1507,
+      "Web Attack � Sql Injection": 21,
+      "Web Attack � XSS": 652
+    },
+    "binary_clean_total": 1101293,
+    "multiclass_clean_total": 1101293
+  }
+}
+
+========== LABEL CONFLICT PAIRS ==========
+{
+  "train_to_validation": [
+    {
+      "earlier_label": "BENIGN",
+      "later_label": "DoS Hulk",
+      "earlier_binary": "BENIGN",
+      "later_binary": "ATTACK",
+      "unique_conflicting_fingerprints": 34
+    }
+  ],
+  "train_to_test": [],
+  "validation_to_test": [
+    {
+      "earlier_label": "DoS Hulk",
+      "later_label": "BENIGN",
+      "earlier_binary": "ATTACK",
+      "later_binary": "BENIGN",
+      "unique_conflicting_fingerprints": 66
+    },
+    {
+      "earlier_label": "DoS slowloris",
+      "later_label": "BENIGN",
+      "earlier_binary": "ATTACK",
+      "later_binary": "BENIGN",
+      "unique_conflicting_fingerprints": 1
+    }
+  ]
+}
+
+REPORT: /home/bijoy/research/genxsec/reports/split_leakage_detail.json
+AUDIT COMPLETE

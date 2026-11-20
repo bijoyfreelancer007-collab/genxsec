@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "created_utc": "2026-11-09T20:25:12.619075+00:00",
+  "method": "Finite-population variance for independent simple random samples without replacement within each label/outcome/pattern stratum; variance of each mean is (1 - n/N) * s^2/n.",
+  "interval_method": "Normal-approximation intervals using finite-population standard errors. Pointwise 95% intervals and Bonferroni family-wise 95% intervals are both reported.",
+  "source_partition": "validation_unique",
+  "comparison_groups": 8,
+  "features_per_group": 76,
+  "feature_contrasts": 608,
+  "intervals_across_both_metrics": 1216,
+  "family_alpha": 0.05,
+  "bonferroni_critical_value": 4.101103709957519,
+  "test_partition_accessed": false,
+  "model_retrained": false,
+  "limitations": [
+    "Intervals quantify row-sampling uncertainty within the fixed validation population only.",
+    "They do not quantify model-training, threshold-selection, SHAP-estimator, or dataset-construction uncertainty.",
+    "Normal approximation may be imperfect for skewed SHAP distributions.",
+    "The comparisons are conditional on the validation-selected TP/FN/FP/TN outcome groups.",
+    "Bonferroni intervals are conservative and are not causal evidence.",
+    "No independent test evaluation is performed."
+  ],
+  "input_sha256": {
+    "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/targeted_composite_shap_v2/manifest.parquet": "030ec0ff35a47dd8a245234cd2f8703a323ddb86c5efc16c746496ceb9a9cb73",
+    "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/targeted_composite_shap_v2/shap_values.parquet": "6ad99e21f181bdc5fc063794706115dbfc31ea5455d1a36055cb00a001d0e72a"
+  },
+  "outputs": {
+    "intervals": "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/targeted_composite_shap_v2/analysis_v2/finite_population_uncertainty_v1/finite_population_shap_intervals.csv",
+    "sampling_overview": "/home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170720Z/baseline_vs_no_port_validation/targeted_composite_shap_v2/analysis_v2/finite_population_uncertainty_v1/sampling_fraction_overview.csv"
+  }
+}

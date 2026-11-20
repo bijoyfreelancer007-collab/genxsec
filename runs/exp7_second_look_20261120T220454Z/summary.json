@@ -1,0 +1,217 @@
+{
+  "created_utc": "2026-11-20T22:04:55.955832+00:00",
+  "dropped": [
+    "Destination Port"
+  ],
+  "expect": {
+    "xgb_C_val_auc": 0.8383,
+    "ae_V5_val_auc": 0.9788
+  },
+  "note": "DECLARED SECOND TEST LOOK, post-hoc: models chosen after exp1b/exp2c, after test was opened in exp4.",
+  "ae_V0_val_auc_not_tested": 0.9725287478652922,
+  "validation": {
+    "ae_noport": {
+      "features": 76,
+      "roc_auc": 0.9788053284565281,
+      "ap": 0.9620742221836703,
+      "threshold": 0.010395519435405731,
+      "tp": 172686,
+      "fp": 20439,
+      "tn": 388326,
+      "fn": 20998,
+      "precision": 0.8941669902912621,
+      "recall": 0.8915862952024948,
+      "f1": 0.892874777991205,
+      "fpr": 0.05000183479505339
+    },
+    "xgb_C_noport": {
+      "features": 76,
+      "roc_auc": 0.8382578756130756,
+      "ap": 0.6320086408679328,
+      "threshold": 5.2020732255186886e-05,
+      "tp": 57139,
+      "fp": 20439,
+      "tn": 388326,
+      "fn": 136545,
+      "precision": 0.7365361313774523,
+      "recall": 0.2950114619689804,
+      "f1": 0.42128274509514785,
+      "fpr": 0.05000183479505339
+    }
+  },
+  "test": {
+    "ae_noport": {
+      "roc_auc": 0.9189346819204877,
+      "ap": 0.6000251814950311,
+      "at_val_threshold": {
+        "threshold": 0.010395519435405731,
+        "tp": 207867,
+        "fp": 97701,
+        "tn": 673732,
+        "fn": 14533,
+        "precision": 0.6802642946905435,
+        "recall": 0.9346537769784172,
+        "f1": 0.7874227225892478,
+        "fpr": 0.12664871738699277
+      },
+      "at_test_5pct_fpr_retrospective": {
+        "threshold": 0.04788045957684517,
+        "tp": 69721,
+        "fp": 38793,
+        "tn": 732640,
+        "fn": 152679,
+        "precision": 0.6425069576275872,
+        "recall": 0.31349370503597124,
+        "f1": 0.4213844080335072,
+        "fpr": 0.050286933537974136
+      },
+      "family_at_val_threshold": {
+        "Bot": {
+          "n": 1953,
+          "recall": 0.27547363031234
+        },
+        "DDoS": {
+          "n": 128013,
+          "recall": 0.9143055783396998
+        },
+        "Infiltration": {
+          "n": 36,
+          "recall": 0.9166666666666666
+        },
+        "PortScan": {
+          "n": 90255,
+          "recall": 0.998958506453936
+        },
+        "Web Attack Brute Force": {
+          "n": 1470,
+          "recall": 0.04897959183673469
+        },
+        "Web Attack Sql Injection": {
+          "n": 21,
+          "recall": 0.14285714285714285
+        },
+        "Web Attack XSS": {
+          "n": 652,
+          "recall": 0.02607361963190184
+        }
+      },
+      "family_at_test_5pct_fpr": {
+        "Bot": {
+          "n": 1953,
+          "recall": 0.002560163850486431
+        },
+        "DDoS": {
+          "n": 128013,
+          "recall": 0.19376938279705969
+        },
+        "Infiltration": {
+          "n": 36,
+          "recall": 0.75
+        },
+        "PortScan": {
+          "n": 90255,
+          "recall": 0.4973020885269514
+        },
+        "Web Attack Brute Force": {
+          "n": 1470,
+          "recall": 0.0
+        },
+        "Web Attack Sql Injection": {
+          "n": 21,
+          "recall": 0.0
+        },
+        "Web Attack XSS": {
+          "n": 652,
+          "recall": 0.0
+        }
+      }
+    },
+    "xgb_C_noport": {
+      "roc_auc": 0.8290952343448711,
+      "ap": 0.45187320615856885,
+      "at_val_threshold": {
+        "threshold": 5.2020732255186886e-05,
+        "tp": 20208,
+        "fp": 38909,
+        "tn": 732524,
+        "fn": 202192,
+        "precision": 0.34183060710117225,
+        "recall": 0.09086330935251799,
+        "f1": 0.14356504225322095,
+        "fpr": 0.050437303045112146
+      },
+      "at_test_5pct_fpr_retrospective": {
+        "threshold": 5.207731373957358e-05,
+        "tp": 20207,
+        "fp": 38891,
+        "tn": 732542,
+        "fn": 202193,
+        "precision": 0.34192358455446886,
+        "recall": 0.0908588129496403,
+        "f1": 0.14356762747870322,
+        "fpr": 0.050413969845728664
+      },
+      "family_at_val_threshold": {
+        "Bot": {
+          "n": 1953,
+          "recall": 0.011264720942140297
+        },
+        "DDoS": {
+          "n": 128013,
+          "recall": 0.020708834259020568
+        },
+        "Infiltration": {
+          "n": 36,
+          "recall": 0.2222222222222222
+        },
+        "PortScan": {
+          "n": 90255,
+          "recall": 0.17124813029749045
+        },
+        "Web Attack Brute Force": {
+          "n": 1470,
+          "recall": 0.9666666666666667
+        },
+        "Web Attack Sql Injection": {
+          "n": 21,
+          "recall": 0.5714285714285714
+        },
+        "Web Attack XSS": {
+          "n": 652,
+          "recall": 0.9785276073619632
+        }
+      },
+      "family_at_test_5pct_fpr": {
+        "Bot": {
+          "n": 1953,
+          "recall": 0.011264720942140297
+        },
+        "DDoS": {
+          "n": 128013,
+          "recall": 0.020701022552397023
+        },
+        "Infiltration": {
+          "n": 36,
+          "recall": 0.2222222222222222
+        },
+        "PortScan": {
+          "n": 90255,
+          "recall": 0.17124813029749045
+        },
+        "Web Attack Brute Force": {
+          "n": 1470,
+          "recall": 0.9666666666666667
+        },
+        "Web Attack Sql Injection": {
+          "n": 21,
+          "recall": 0.5714285714285714
+        },
+        "Web Attack XSS": {
+          "n": 652,
+          "recall": 0.9785276073619632
+        }
+      }
+    }
+  },
+  "status": "COMPLETED"
+}

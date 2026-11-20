@@ -1,0 +1,23 @@
+{
+  "experiment": "targeted_composite_pattern_shap",
+  "validation_rows": 602449,
+  "sample_rows": 1054,
+  "strata": 19,
+  "sampling_seed": 20261110,
+  "model": "no_port_unique",
+  "model_total_rounds": 300,
+  "model_rounds_used": 251,
+  "feature_count": 76,
+  "destination_port_in_model": false,
+  "shap_version": "0.54.1",
+  "xgboost_version": "3.4.1",
+  "explainer": "TreeExplainer",
+  "feature_perturbation": "tree_path_dependent",
+  "model_output": "raw",
+  "expected_value": 0.38335487246513367,
+  "max_abs_additivity_residual": 1.049041748046875e-05,
+  "mean_abs_additivity_residual": 2.0227407730999403e-06,
+  "max_abs_probability_alignment_error": 0.0,
+  "all_shap_values_finite": true,
+  "test_partition_accessed": false
+}

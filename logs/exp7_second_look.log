@@ -1,0 +1,8 @@
+RUN: /home/bijoy/research/genxsec/runs/exp7_second_look_20261120T220454Z
+train (924774, 77) val (602449, 77)
+AE V0 val AUC 0.9725
+VAL  AE-noport AUC 0.9788 (expect 0.9788)  XGB-C-noport AUC 0.8383 (expect 0.8383)
+reproduction OK — loading test (second look)
+TEST ae_noport: AUC 0.9189  F1@val-thr 0.7874 (FPR 0.1266)  F1@test5% 0.4214
+TEST xgb_C_noport: AUC 0.8291  F1@val-thr 0.1436 (FPR 0.0504)  F1@test5% 0.1436
+DONE: /home/bijoy/research/genxsec/runs/exp7_second_look_20261120T220454Z/summary.json

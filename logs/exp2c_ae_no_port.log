@@ -1,0 +1,9 @@
+RUN: /home/bijoy/research/genxsec/runs/exp2c_ae_no_port_20261120T211420Z
+=== LOAD ===
+train (924774, 77), val (602449, 77)
+
+=== ABLATIONS (each retrains from scratch) ===
+V0_full                   feat=77  AUC=0.9725  F1=0.8808
+V5_drop_dst_port          feat=76  AUC=0.9788  F1=0.8929
+
+DONE: /home/bijoy/research/genxsec/runs/exp2c_ae_no_port_20261120T211233Z/summary.json

@@ -1,0 +1,312 @@
+Available RAM: 9.41 GiB
+========== NO-DESTINATION-PORT ABLATION ==========
+Started UTC: 2026-11-09T17:04:13.941033+00:00
+XGBoost: 3.4.1
+Output: /home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170412Z
+Original features: 77
+Excluded: Destination Port
+Model features: 76
+Rounds: 300
+Seed: 2026
+Threads: 3
+Validation file: /home/bijoy/research/genxsec/data/clean_cross_day/validation_unique.parquet
+Test data will not be opened.
+Available RAM: 9.40 GiB
+Loading: validation_unique.parquet
+Available RAM: 8.17 GiB
+
+========== TRAIN NO-PORT ROWS ==========
+Loading: train_rows.parquet
+Training rows: 975827
+Benign: 961992
+Attack: 13835
+scale_pos_weight: 69.53321286591977
+[0]	validation-aucpr:0.33171	validation-logloss:0.66987
+[25]	validation-aucpr:0.43566	validation-logloss:0.92951
+[50]	validation-aucpr:0.53360	validation-logloss:1.45521
+[75]	validation-aucpr:0.51203	validation-logloss:2.06418
+[100]	validation-aucpr:0.43735	validation-logloss:2.64995
+[125]	validation-aucpr:0.43960	validation-logloss:3.08348
+[150]	validation-aucpr:0.41611	validation-logloss:3.43303
+[175]	validation-aucpr:0.42116	validation-logloss:3.62586
+[200]	validation-aucpr:0.44433	validation-logloss:3.72369
+[225]	validation-aucpr:0.45121	validation-logloss:3.79609
+[250]	validation-aucpr:0.46209	validation-logloss:3.85812
+[275]	validation-aucpr:0.46311	validation-logloss:3.91412
+[299]	validation-aucpr:0.46629	validation-logloss:3.94338
+Best validation AUC-PR: 0.53534291 at round 56
+
+ROWS BEST_ITERATION RESULT: {
+  "rounds_used": 56,
+  "ROC_AUC": 0.6992288428563264,
+  "average_precision": 0.5686535843375848,
+  "threshold_0.5": {
+    "threshold": 0.5,
+    "TP": 914,
+    "FP": 197,
+    "TN": 408568,
+    "FN": 192770,
+    "precision": 0.8226822682268227,
+    "recall": 0.004719026868507466,
+    "FPR": 0.0004819395006911061,
+    "FNR": 0.9952809731314926,
+    "F1": 0.009384224441079083
+  },
+  "FPR_targets": {
+    "0.001": {
+      "threshold": 0.3873126208782196,
+      "TP": 2306,
+      "FP": 290,
+      "TN": 408475,
+      "FN": 191378,
+      "precision": 0.8882896764252697,
+      "recall": 0.01190599120216435,
+      "FPR": 0.0007094540873117806,
+      "FNR": 0.9880940087978356,
+      "F1": 0.023497045037701243,
+      "target_FPR": 0.001,
+      "allowed_FP": 408
+    },
+    "0.01": {
+      "threshold": 0.08021619915962219,
+      "TP": 5301,
+      "FP": 4058,
+      "TN": 404707,
+      "FN": 188383,
+      "precision": 0.5664066673789935,
+      "recall": 0.027369323227525246,
+      "FPR": 0.009927464435555882,
+      "FNR": 0.9726306767724747,
+      "F1": 0.05221554055052378,
+      "target_FPR": 0.01,
+      "allowed_FP": 4087
+    },
+    "0.05": {
+      "threshold": 0.012204735539853573,
+      "TP": 9931,
+      "FP": 20405,
+      "TN": 388360,
+      "FN": 183753,
+      "precision": 0.32736682489451474,
+      "recall": 0.05127424051547882,
+      "FPR": 0.0499186574192996,
+      "FNR": 0.9487257594845212,
+      "F1": 0.08866172663155077,
+      "target_FPR": 0.05,
+      "allowed_FP": 20438
+    }
+  }
+}
+
+ROWS FINAL_300_ROUNDS RESULT: {
+  "rounds_used": 300,
+  "ROC_AUC": 0.7333037701991407,
+  "average_precision": 0.47041677636718504,
+  "threshold_0.5": {
+    "threshold": 0.5,
+    "TP": 81,
+    "FP": 9,
+    "TN": 408756,
+    "FN": 193603,
+    "precision": 0.9,
+    "recall": 0.0004182069763119308,
+    "FPR": 2.2017540640710433e-05,
+    "FNR": 0.9995817930236881,
+    "F1": 0.0008360254729736704
+  },
+  "FPR_targets": {
+    "0.001": {
+      "threshold": 0.00617313664406538,
+      "TP": 1984,
+      "FP": 408,
+      "TN": 408357,
+      "FN": 191700,
+      "precision": 0.8294314381270903,
+      "recall": 0.010243489395097168,
+      "FPR": 0.0009981285090455397,
+      "FNR": 0.9897565106049029,
+      "F1": 0.02023705093943165,
+      "target_FPR": 0.001,
+      "allowed_FP": 408
+    },
+    "0.01": {
+      "threshold": 0.00016144648543559015,
+      "TP": 6126,
+      "FP": 4087,
+      "TN": 404678,
+      "FN": 187558,
+      "precision": 0.5998237540389699,
+      "recall": 0.031628838726998613,
+      "FPR": 0.00999840984428706,
+      "FNR": 0.9683711612730014,
+      "F1": 0.060089162665463436,
+      "target_FPR": 0.01,
+      "allowed_FP": 4087
+    },
+    "0.05": {
+      "threshold": 2.4030203348957002e-05,
+      "TP": 19248,
+      "FP": 20435,
+      "TN": 388330,
+      "FN": 174436,
+      "precision": 0.4850439734899075,
+      "recall": 0.0993783688895314,
+      "FPR": 0.0499920492214353,
+      "FNR": 0.9006216311104686,
+      "F1": 0.16495905590764762,
+      "target_FPR": 0.05,
+      "allowed_FP": 20438
+    }
+  }
+}
+Available RAM: 8.88 GiB
+
+========== TRAIN NO-PORT UNIQUE ==========
+Loading: train_unique.parquet
+Training rows: 924774
+Benign: 915622
+Attack: 9152
+scale_pos_weight: 100.04611013986013
+[0]	validation-aucpr:0.37146	validation-logloss:0.66799
+[25]	validation-aucpr:0.41480	validation-logloss:0.92176
+[50]	validation-aucpr:0.38020	validation-logloss:1.49602
+[75]	validation-aucpr:0.36764	validation-logloss:2.10152
+[100]	validation-aucpr:0.40011	validation-logloss:2.63311
+[125]	validation-aucpr:0.56111	validation-logloss:2.95116
+[150]	validation-aucpr:0.54132	validation-logloss:3.23119
+[175]	validation-aucpr:0.56980	validation-logloss:3.37857
+[200]	validation-aucpr:0.57624	validation-logloss:3.47714
+[225]	validation-aucpr:0.57649	validation-logloss:3.55115
+[250]	validation-aucpr:0.58500	validation-logloss:3.58799
+[275]	validation-aucpr:0.57420	validation-logloss:3.65013
+[299]	validation-aucpr:0.56627	validation-logloss:3.69088
+Best validation AUC-PR: 0.58499559 at round 251
+
+UNIQUE BEST_ITERATION RESULT: {
+  "rounds_used": 251,
+  "ROC_AUC": 0.828012207541739,
+  "average_precision": 0.5887382099116735,
+  "threshold_0.5": {
+    "threshold": 0.5,
+    "TP": 103,
+    "FP": 5,
+    "TN": 408760,
+    "FN": 193581,
+    "precision": 0.9537037037037037,
+    "recall": 0.0005317940562978873,
+    "FPR": 1.2231967022616907e-05,
+    "FNR": 0.9994682059437021,
+    "F1": 0.0010629953764861296
+  },
+  "FPR_targets": {
+    "0.001": {
+      "threshold": 0.002582293003797531,
+      "TP": 2083,
+      "FP": 408,
+      "TN": 408357,
+      "FN": 191601,
+      "precision": 0.8362103572862304,
+      "recall": 0.010754631255033974,
+      "FPR": 0.0009981285090455397,
+      "FNR": 0.989245368744966,
+      "F1": 0.021236141200458778,
+      "target_FPR": 0.001,
+      "allowed_FP": 408
+    },
+    "0.01": {
+      "threshold": 0.00028314735391177237,
+      "TP": 8019,
+      "FP": 4082,
+      "TN": 404683,
+      "FN": 185665,
+      "precision": 0.6626725064044294,
+      "recall": 0.04140249065488115,
+      "FPR": 0.009986177877264442,
+      "FNR": 0.9585975093451189,
+      "F1": 0.07793570959982507,
+      "target_FPR": 0.01,
+      "allowed_FP": 4087
+    },
+    "0.05": {
+      "threshold": 4.420474942889996e-05,
+      "TP": 25665,
+      "FP": 20438,
+      "TN": 388327,
+      "FN": 168019,
+      "precision": 0.5566882849272282,
+      "recall": 0.1325096549017988,
+      "FPR": 0.049999388401648866,
+      "FNR": 0.8674903450982012,
+      "F1": 0.21406498267212154,
+      "target_FPR": 0.05,
+      "allowed_FP": 20438
+    }
+  }
+}
+
+UNIQUE FINAL_300_ROUNDS RESULT: {
+  "rounds_used": 300,
+  "ROC_AUC": 0.8145668788339379,
+  "average_precision": 0.5697719400831026,
+  "threshold_0.5": {
+    "threshold": 0.5,
+    "TP": 103,
+    "FP": 5,
+    "TN": 408760,
+    "FN": 193581,
+    "precision": 0.9537037037037037,
+    "recall": 0.0005317940562978873,
+    "FPR": 1.2231967022616907e-05,
+    "FNR": 0.9994682059437021,
+    "F1": 0.0010629953764861296
+  },
+  "FPR_targets": {
+    "0.001": {
+      "threshold": 0.0023162169381976128,
+      "TP": 2038,
+      "FP": 407,
+      "TN": 408358,
+      "FN": 191646,
+      "precision": 0.8335378323108384,
+      "recall": 0.010522294045971789,
+      "FPR": 0.0009956821156410162,
+      "FNR": 0.9894777059540282,
+      "F1": 0.02078224026023688,
+      "target_FPR": 0.001,
+      "allowed_FP": 408
+    },
+    "0.01": {
+      "threshold": 0.00022468208044301718,
+      "TP": 8053,
+      "FP": 4087,
+      "TN": 404678,
+      "FN": 185631,
+      "precision": 0.6633443163097199,
+      "recall": 0.04157803432395035,
+      "FPR": 0.00999840984428706,
+      "FNR": 0.9584219656760496,
+      "F1": 0.07825132151741293,
+      "target_FPR": 0.01,
+      "allowed_FP": 4087
+    },
+    "0.05": {
+      "threshold": 3.39788748533465e-05,
+      "TP": 27592,
+      "FP": 20438,
+      "TN": 388327,
+      "FN": 166092,
+      "precision": 0.5744742869040184,
+      "recall": 0.14245885049875054,
+      "FPR": 0.049999388401648866,
+      "FNR": 0.8575411495012495,
+      "F1": 0.2283028703343621,
+      "target_FPR": 0.05,
+      "allowed_FP": 20438
+    }
+  }
+}
+
+========== ABLATION TRAINING COMPLETE ==========
+REPORT: /home/bijoy/research/genxsec/runs/xgb_no_destination_port_retry_20261109T170412Z/no_port_validation_results.json
+TEST DATA WAS NOT OPENED.
+DURATION: 107.58

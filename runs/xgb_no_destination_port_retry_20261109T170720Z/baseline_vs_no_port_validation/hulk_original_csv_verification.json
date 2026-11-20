@@ -1,0 +1,212 @@
+{
+  "source_file": "/home/bijoy/datasets/CIC-IDS-2017/MachineLearningCSV/Wednesday-workingHours.pcap_ISCX.csv",
+  "source_row_semantics": "1-based CSV data-record ordinal after header",
+  "selected_records": 20,
+  "features_checked_per_record": 77,
+  "total_feature_comparisons": 1540,
+  "total_feature_mismatches": 0,
+  "all_labels_match": true,
+  "test_partition_accessed": false,
+  "records": [
+    {
+      "group": "TP_NONZERO_BYTES",
+      "row_index": 74861,
+      "source_row": 78399,
+      "label_raw": "DoS Hulk",
+      "score": 0.00030219019390642643,
+      "feature_count": 77,
+      "mismatch_count": 0,
+      "mismatched_features": []
+    },
+    {
+      "group": "TP_NONZERO_BYTES",
+      "row_index": 81174,
+      "source_row": 85695,
+      "label_raw": "DoS Hulk",
+      "score": 0.00041471084114164114,
+      "feature_count": 77,
+      "mismatch_count": 0,
+      "mismatched_features": []
+    },
+    {
+      "group": "FN_NONZERO_BYTES",
+      "row_index": 94801,
+      "source_row": 101628,
+      "label_raw": "DoS Hulk",
+      "score": 7.183061370596988e-06,
+      "feature_count": 77,
+      "mismatch_count": 0,
+      "mismatched_features": []
+    },
+    {
+      "group": "TP_NONZERO_BYTES",
+      "row_index": 99919,
+      "source_row": 107459,
+      "label_raw": "DoS Hulk",
+      "score": 0.0003711196477524936,
+      "feature_count": 77,
+      "mismatch_count": 0,
+      "mismatched_features": []
+    },
+    {
+      "group": "TP_NONZERO_BYTES",
+      "row_index": 99929,
+      "source_row": 107470,
+      "label_raw": "DoS Hulk",
+      "score": 0.0003744240093510598,
+      "feature_count": 77,
+      "mismatch_count": 0,
+      "mismatched_features": []
+    },
+    {
+      "group": "TP_BOTH_BYTES_ZERO",
+      "row_index": 108694,
+      "source_row": 118674,
+      "label_raw": "DoS Hulk",
+      "score": 0.002355533419176936,
+      "feature_count": 77,
+      "mismatch_count": 0,
+      "mismatched_features": []
+    },
+    {
+      "group": "FN_NONZERO_BYTES",
+      "row_index": 114042,
+      "source_row": 125806,
+      "label_raw": "DoS Hulk",
+      "score": 1.4523006939271e-05,
+      "feature_count": 77,
+      "mismatch_count": 0,
+      "mismatched_features": []
+    },
+    {
+      "group": "FN_NONZERO_BYTES",
+      "row_index": 124242,
+      "source_row": 139529,
+      "label_raw": "DoS Hulk",
+      "score": 8.176453775377013e-06,
+      "feature_count": 77,
+      "mismatch_count": 0,
+      "mismatched_features": []
+    },
+    {
+      "group": "TP_NONZERO_BYTES",
+      "row_index": 130705,
+      "source_row": 147831,
+      "label_raw": "DoS Hulk",
+      "score": 0.0004345547058619559,
+      "feature_count": 77,
+      "mismatch_count": 0,
+      "mismatched_features": []
+    },
+    {
+      "group": "FN_NONZERO_BYTES",
+      "row_index": 155208,
+      "source_row": 180397,
+      "label_raw": "DoS Hulk",
+      "score": 1.2658834748435766e-05,
+      "feature_count": 77,
+      "mismatch_count": 0,
+      "mismatched_features": []
+    },
+    {
+      "group": "FN_NONZERO_BYTES",
+      "row_index": 165330,
+      "source_row": 193666,
+      "label_raw": "DoS Hulk",
+      "score": 1.1893936971318908e-05,
+      "feature_count": 77,
+      "mismatch_count": 0,
+      "mismatched_features": []
+    },
+    {
+      "group": "FN_BOTH_BYTES_ZERO",
+      "row_index": 257727,
+      "source_row": 316061,
+      "label_raw": "DoS Hulk",
+      "score": 9.882971062324941e-05,
+      "feature_count": 77,
+      "mismatch_count": 0,
+      "mismatched_features": []
+    },
+    {
+      "group": "TP_BOTH_BYTES_ZERO",
+      "row_index": 259200,
+      "source_row": 318414,
+      "label_raw": "DoS Hulk",
+      "score": 0.0003259155491832644,
+      "feature_count": 77,
+      "mismatch_count": 0,
+      "mismatched_features": []
+    },
+    {
+      "group": "FN_BOTH_BYTES_ZERO",
+      "row_index": 260283,
+      "source_row": 319980,
+      "label_raw": "DoS Hulk",
+      "score": 0.00027992980903945863,
+      "feature_count": 77,
+      "mismatch_count": 0,
+      "mismatched_features": []
+    },
+    {
+      "group": "TP_BOTH_BYTES_ZERO",
+      "row_index": 262829,
+      "source_row": 324090,
+      "label_raw": "DoS Hulk",
+      "score": 0.0003319903335068375,
+      "feature_count": 77,
+      "mismatch_count": 0,
+      "mismatched_features": []
+    },
+    {
+      "group": "TP_BOTH_BYTES_ZERO",
+      "row_index": 266888,
+      "source_row": 328954,
+      "label_raw": "DoS Hulk",
+      "score": 0.0009380936971865594,
+      "feature_count": 77,
+      "mismatch_count": 0,
+      "mismatched_features": []
+    },
+    {
+      "group": "FN_BOTH_BYTES_ZERO",
+      "row_index": 267623,
+      "source_row": 329710,
+      "label_raw": "DoS Hulk",
+      "score": 1.1017572433047462e-05,
+      "feature_count": 77,
+      "mismatch_count": 0,
+      "mismatched_features": []
+    },
+    {
+      "group": "FN_BOTH_BYTES_ZERO",
+      "row_index": 268025,
+      "source_row": 330117,
+      "label_raw": "DoS Hulk",
+      "score": 3.3345269912388176e-05,
+      "feature_count": 77,
+      "mismatch_count": 0,
+      "mismatched_features": []
+    },
+    {
+      "group": "TP_BOTH_BYTES_ZERO",
+      "row_index": 268159,
+      "source_row": 330254,
+      "label_raw": "DoS Hulk",
+      "score": 0.0006427256157621741,
+      "feature_count": 77,
+      "mismatch_count": 0,
+      "mismatched_features": []
+    },
+    {
+      "group": "FN_BOTH_BYTES_ZERO",
+      "row_index": 268413,
+      "source_row": 330509,
+      "label_raw": "DoS Hulk",
+      "score": 5.709397737518884e-05,
+      "feature_count": 77,
+      "mismatch_count": 0,
+      "mismatched_features": []
+    }
+  ]
+}
