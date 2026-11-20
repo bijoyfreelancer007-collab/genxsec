@@ -3,9 +3,10 @@ __pycache__/
 *.pyc
 data/
 runs/
-outputs/offline_simulation/*.pcap
 *.log
 *.pid
 latest_*_run
 last_log
 job.pid
+outputs/
+*.pcap
