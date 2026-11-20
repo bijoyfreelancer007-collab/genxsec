@@ -48,13 +48,22 @@ def load_split(name):
     return X, y, feat_cols, nonfinite_report
 
 
-def fit_xgb(X, y, seed=2026):
-    clf = xgb.XGBClassifier(
-        n_estimators=400, max_depth=6, learning_rate=0.05,
-        subsample=0.8, colsample_bytree=0.8,
-        eval_metric="aucpr", tree_method="hist",
-        random_state=seed, n_jobs=8,
-    )
+def fit_xgb(X, y, seed=2026, params="default"):
+    if params == "tuned":
+        clf = xgb.XGBClassifier(
+            n_estimators=300, max_depth=7, learning_rate=0.08,
+            subsample=0.8, colsample_bytree=0.8,
+            min_child_weight=5, reg_lambda=5.0,
+            eval_metric="aucpr", tree_method="hist",
+            random_state=seed, n_jobs=8,
+        )
+    else:
+        clf = xgb.XGBClassifier(
+            n_estimators=400, max_depth=6, learning_rate=0.05,
+            subsample=0.8, colsample_bytree=0.8,
+            eval_metric="aucpr", tree_method="hist",
+            random_state=seed, n_jobs=8,
+        )
     clf.fit(X, y)
     return clf
 
@@ -89,13 +98,21 @@ def main():
     print(f"val   rows={len(Xva)} pos={int(yva.sum())}", flush=True)
     print(f"nonfinite in train: {nf_tr}", flush=True)
     print(f"nonfinite in val:   {nf_va}", flush=True)
+    Xtr_raw = Xtr.astype(np.float32)
+    Xva_raw = Xva.astype(np.float32)
     med = Xtr.median()
     Xtr_i = Xtr.fillna(med).astype(np.float32)
     Xva_i = Xva.fillna(med).astype(np.float32)
     results = {}
-    print("=== BASELINE (no augmentation) ===", flush=True)
-    clf0 = fit_xgb(Xtr_i, ytr)
-    results["baseline_no_aug"] = evaluate(clf0, Xva_i, yva, "baseline")
+    print("=== BASELINE_IMPUTED (no augmentation) ===", flush=True)
+    clf0_i = fit_xgb(Xtr_i, ytr)
+    results["baseline_imputed"] = evaluate(clf0_i, Xva_i, yva, "baseline_imputed")
+    print("=== BASELINE_NAN_NATIVE (no augmentation) ===", flush=True)
+    clf0_n = fit_xgb(Xtr_raw, ytr)
+    results["baseline_nan_native"] = evaluate(clf0_n, Xva_raw, yva, "baseline_nan_native")
+    print("=== BASELINE_NAN_NATIVE_TUNED ===", flush=True)
+    clf0_n_t = fit_xgb(Xtr_raw, ytr, params="tuned")
+    results["baseline_nan_native_tuned"] = evaluate(clf0_n_t, Xva_raw, yva, "baseline_nan_native_tuned")
     print("=== SMOTE (attacks to 20% of training) ===", flush=True)
     pos = int(ytr.sum()); neg = len(ytr) - pos
     desired_pos = neg // 5
@@ -106,6 +123,9 @@ def main():
         print(f"after SMOTE: rows={len(Xres)} pos={int(yres.sum())}", flush=True)
         clf1 = fit_xgb(Xres, yres)
         results["smote_20pct"] = evaluate(clf1, Xva_i, yva, "smote_20pct")
+        print("=== SMOTE_TUNED ===", flush=True)
+        clf1_t = fit_xgb(Xres, yres, params="tuned")
+        results["smote_20pct_tuned"] = evaluate(clf1_t, Xva_i, yva, "smote_20pct_tuned")
     else:
         print("SKIP SMOTE: train already has enough positives", flush=True)
     summary = {
