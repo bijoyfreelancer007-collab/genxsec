@@ -1,0 +1,1226 @@
+{
+  "created_utc": "2026-11-20T19:04:14.637789+00:00",
+  "ae_run": "exp2_ae_benign_20261120T175319Z",
+  "n_samples": 400,
+  "n_attack": 200,
+  "n_benign": 200,
+  "n_features": 77,
+  "population_top15": [
+    {
+      "feature": "Max Packet Length",
+      "mean_abs_shap_attack": 0.8261297942698002,
+      "mean_abs_shap_benign": 0.331571439881227,
+      "separation": 0.49455835438857315
+    },
+    {
+      "feature": "Min Packet Length",
+      "mean_abs_shap_attack": 0.8120331799983979,
+      "mean_abs_shap_benign": 0.39623408902436497,
+      "separation": 0.4157990909740329
+    },
+    {
+      "feature": "Bwd Packet Length Std",
+      "mean_abs_shap_attack": 0.49798913911101406,
+      "mean_abs_shap_benign": 0.10936315490413108,
+      "separation": 0.388625984206883
+    },
+    {
+      "feature": "Fwd IAT Std",
+      "mean_abs_shap_attack": 0.37390911430120466,
+      "mean_abs_shap_benign": 0.11201600578380749,
+      "separation": 0.26189310851739717
+    },
+    {
+      "feature": "Packet Length Mean",
+      "mean_abs_shap_attack": 0.4909519050270319,
+      "mean_abs_shap_benign": 0.23462874495249708,
+      "separation": 0.2563231600745348
+    },
+    {
+      "feature": "Packet Length Std",
+      "mean_abs_shap_attack": 0.3099326833570376,
+      "mean_abs_shap_benign": 0.14134592211805283,
+      "separation": 0.16858676123898478
+    },
+    {
+      "feature": "Fwd Packet Length Min",
+      "mean_abs_shap_attack": 0.4175798803567886,
+      "mean_abs_shap_benign": 0.26622934006154536,
+      "separation": 0.15135054029524325
+    },
+    {
+      "feature": "Flow Duration",
+      "mean_abs_shap_attack": 0.2828451488818973,
+      "mean_abs_shap_benign": 0.13412705967231886,
+      "separation": 0.14871808920957846
+    },
+    {
+      "feature": "Fwd Packet Length Std",
+      "mean_abs_shap_attack": 0.21630774731514976,
+      "mean_abs_shap_benign": 0.08259343852143503,
+      "separation": 0.13371430879371474
+    },
+    {
+      "feature": "Bwd IAT Total",
+      "mean_abs_shap_attack": 0.23262300450354814,
+      "mean_abs_shap_benign": 0.10447671314701439,
+      "separation": 0.12814629135653377
+    },
+    {
+      "feature": "Average Packet Size",
+      "mean_abs_shap_attack": 0.22538646048866212,
+      "mean_abs_shap_benign": 0.1164358379645273,
+      "separation": 0.10895062252413482
+    },
+    {
+      "feature": "Idle Min",
+      "mean_abs_shap_attack": 0.18553530670702456,
+      "mean_abs_shap_benign": 0.0824406316317618,
+      "separation": 0.10309467507526276
+    },
+    {
+      "feature": "Bwd IAT Max",
+      "mean_abs_shap_attack": 0.1972054024413228,
+      "mean_abs_shap_benign": 0.11150746114552021,
+      "separation": 0.0856979412958026
+    },
+    {
+      "feature": "FIN Flag Count",
+      "mean_abs_shap_attack": 0.08839945495128632,
+      "mean_abs_shap_benign": 0.006025589108467102,
+      "separation": 0.08237386584281921
+    },
+    {
+      "feature": "Bwd Packet Length Mean",
+      "mean_abs_shap_attack": 0.14134842480067164,
+      "mean_abs_shap_benign": 0.06165973660099553,
+      "separation": 0.07968868819967612
+    }
+  ],
+  "per_sample": {
+    "attack_top10": [
+      {
+        "mse": 2.0045413970947266,
+        "sample_global_idx": 242135,
+        "top_features": [
+          {
+            "feature": "Max Packet Length",
+            "shap": -0.997657835483551,
+            "value_std": 2.100383758544922
+          },
+          {
+            "feature": "Min Packet Length",
+            "shap": -0.9381245374679565,
+            "value_std": -0.9961138367652893
+          },
+          {
+            "feature": "Bwd Packet Length Std",
+            "shap": 0.5516712665557861,
+            "value_std": 2.659965753555298
+          },
+          {
+            "feature": "Packet Length Std",
+            "shap": -0.5143518447875977,
+            "value_std": 2.1487889289855957
+          },
+          {
+            "feature": "Fwd IAT Std",
+            "shap": -0.4942034184932709,
+            "value_std": 2.092132091522217
+          },
+          {
+            "feature": "Bwd IAT Max",
+            "shap": -0.4196590185165405,
+            "value_std": 2.222943067550659
+          },
+          {
+            "feature": "Bwd IAT Total",
+            "shap": -0.41557613015174866,
+            "value_std": 2.051645040512085
+          },
+          {
+            "feature": "Flow IAT Min",
+            "shap": -0.3879026174545288,
+            "value_std": -0.643251359462738
+          },
+          {
+            "feature": "Bwd IAT Mean",
+            "shap": -0.3811349868774414,
+            "value_std": 2.226846218109131
+          },
+          {
+            "feature": "Flow Duration",
+            "shap": -0.3705902099609375,
+            "value_std": 1.6896226406097412
+          }
+        ]
+      },
+      {
+        "mse": 1.9130619764328003,
+        "sample_global_idx": 95904,
+        "top_features": [
+          {
+            "feature": "Min Packet Length",
+            "shap": -0.930402398109436,
+            "value_std": -0.9961138367652893
+          },
+          {
+            "feature": "Max Packet Length",
+            "shap": -0.8330619931221008,
+            "value_std": 1.69890296459198
+          },
+          {
+            "feature": "Bwd Header Length",
+            "shap": 0.5195977687835693,
+            "value_std": 1.0677556991577148
+          },
+          {
+            "feature": "Fwd IAT Std",
+            "shap": -0.4946204125881195,
+            "value_std": 2.0720887184143066
+          },
+          {
+            "feature": "Bwd Packet Length Std",
+            "shap": 0.46600013971328735,
+            "value_std": 2.2027578353881836
+          },
+          {
+            "feature": "Packet Length Std",
+            "shap": -0.4614635109901428,
+            "value_std": 1.755223274230957
+          },
+          {
+            "feature": "Bwd IAT Max",
+            "shap": -0.42919445037841797,
+            "value_std": 2.1938159465789795
+          },
+          {
+            "feature": "Bwd IAT Total",
+            "shap": -0.403622031211853,
+            "value_std": 2.026564836502075
+          },
+          {
+            "feature": "FIN Flag Count",
+            "shap": 0.3815353512763977,
+            "value_std": 9.051889419555664
+          },
+          {
+            "feature": "Bwd IAT Mean",
+            "shap": -0.3696627914905548,
+            "value_std": 2.1003828048706055
+          }
+        ]
+      },
+      {
+        "mse": 1.8368377685546875,
+        "sample_global_idx": 193180,
+        "top_features": [
+          {
+            "feature": "Min Packet Length",
+            "shap": -0.9149116277694702,
+            "value_std": -0.9961138367652893
+          },
+          {
+            "feature": "Max Packet Length",
+            "shap": -0.8999900221824646,
+            "value_std": 1.8166530132293701
+          },
+          {
+            "feature": "Idle Std",
+            "shap": 0.5419504046440125,
+            "value_std": 5.000133991241455
+          },
+          {
+            "feature": "Bwd Header Length",
+            "shap": 0.5167398452758789,
+            "value_std": 1.0677556991577148
+          },
+          {
+            "feature": "Bwd Packet Length Std",
+            "shap": 0.4731084406375885,
+            "value_std": 2.2794899940490723
+          },
+          {
+            "feature": "Packet Length Std",
+            "shap": -0.44458162784576416,
+            "value_std": 1.862809419631958
+          },
+          {
+            "feature": "Fwd IAT Std",
+            "shap": -0.4422176480293274,
+            "value_std": 2.1369409561157227
+          },
+          {
+            "feature": "Flow Bytes/s",
+            "shap": -0.4267774522304535,
+            "value_std": -0.6076295375823975
+          },
+          {
+            "feature": "Bwd IAT Total",
+            "shap": -0.39597973227500916,
+            "value_std": 2.0753581523895264
+          },
+          {
+            "feature": "Packet Length Mean",
+            "shap": -0.3866207003593445,
+            "value_std": 1.6408544778823853
+          }
+        ]
+      },
+      {
+        "mse": 1.7545830011367798,
+        "sample_global_idx": 206790,
+        "top_features": [
+          {
+            "feature": "Min Packet Length",
+            "shap": -0.9257422685623169,
+            "value_std": -0.9961138367652893
+          },
+          {
+            "feature": "Max Packet Length",
+            "shap": -0.8377781510353088,
+            "value_std": 1.69890296459198
+          },
+          {
+            "feature": "Fwd IAT Std",
+            "shap": -0.48464977741241455,
+            "value_std": 2.1033267974853516
+          },
+          {
+            "feature": "Packet Length Std",
+            "shap": -0.48395174741744995,
+            "value_std": 1.7977755069732666
+          },
+          {
+            "feature": "Bwd Packet Length Std",
+            "shap": 0.4643206000328064,
+            "value_std": 2.250819683074951
+          },
+          {
+            "feature": "Bwd Header Length",
+            "shap": 0.4470089375972748,
+            "value_std": 0.994006335735321
+          },
+          {
+            "feature": "FIN Flag Count",
+            "shap": 0.408945769071579,
+            "value_std": 9.051889419555664
+          },
+          {
+            "feature": "Flow Duration",
+            "shap": -0.37914755940437317,
+            "value_std": 1.694655179977417
+          },
+          {
+            "feature": "Bwd IAT Max",
+            "shap": -0.3707076609134674,
+            "value_std": 1.565630555152893
+          },
+          {
+            "feature": "Flow Bytes/s",
+            "shap": -0.3564237952232361,
+            "value_std": -0.5581017732620239
+          }
+        ]
+      },
+      {
+        "mse": 1.7405613660812378,
+        "sample_global_idx": 244046,
+        "top_features": [
+          {
+            "feature": "Max Packet Length",
+            "shap": -0.9239646196365356,
+            "value_std": 1.9086123704910278
+          },
+          {
+            "feature": "Min Packet Length",
+            "shap": -0.9029145240783691,
+            "value_std": -0.9961138367652893
+          },
+          {
+            "feature": "Packet Length Std",
+            "shap": -0.5229772925376892,
+            "value_std": 2.052797555923462
+          },
+          {
+            "feature": "Bwd Packet Length Std",
+            "shap": 0.48223239183425903,
+            "value_std": 2.469494104385376
+          },
+          {
+            "feature": "Fwd IAT Std",
+            "shap": -0.44727253913879395,
+            "value_std": 2.15844988822937
+          },
+          {
+            "feature": "Bwd IAT Max",
+            "shap": -0.3895809054374695,
+            "value_std": 2.2235875129699707
+          },
+          {
+            "feature": "Bwd IAT Total",
+            "shap": -0.37851768732070923,
+            "value_std": 2.053148031234741
+          },
+          {
+            "feature": "Flow IAT Min",
+            "shap": -0.37732401490211487,
+            "value_std": -0.7196232080459595
+          },
+          {
+            "feature": "Packet Length Mean",
+            "shap": -0.37607041001319885,
+            "value_std": 1.7574710845947266
+          },
+          {
+            "feature": "Flow Bytes/s",
+            "shap": -0.3673500120639801,
+            "value_std": -0.576896071434021
+          }
+        ]
+      },
+      {
+        "mse": 1.7352755069732666,
+        "sample_global_idx": 241577,
+        "top_features": [
+          {
+            "feature": "Max Packet Length",
+            "shap": -0.9247464537620544,
+            "value_std": 1.9079911708831787
+          },
+          {
+            "feature": "Min Packet Length",
+            "shap": -0.9032346606254578,
+            "value_std": -0.9961138367652893
+          },
+          {
+            "feature": "Packet Length Std",
+            "shap": -0.5137202739715576,
+            "value_std": 2.036314010620117
+          },
+          {
+            "feature": "Bwd Packet Length Std",
+            "shap": 0.4810170829296112,
+            "value_std": 2.469247579574585
+          },
+          {
+            "feature": "Fwd IAT Std",
+            "shap": -0.44415396451950073,
+            "value_std": 2.1103785037994385
+          },
+          {
+            "feature": "Bwd IAT Max",
+            "shap": -0.3862682580947876,
+            "value_std": 2.196312189102173
+          },
+          {
+            "feature": "Flow IAT Min",
+            "shap": -0.3795278072357178,
+            "value_std": -0.7196232080459595
+          },
+          {
+            "feature": "Bwd IAT Total",
+            "shap": -0.3754989206790924,
+            "value_std": 2.026029109954834
+          },
+          {
+            "feature": "Packet Length Mean",
+            "shap": -0.3694747984409332,
+            "value_std": 1.716970443725586
+          },
+          {
+            "feature": "Flow Bytes/s",
+            "shap": -0.3621870279312134,
+            "value_std": -0.5407807230949402
+          }
+        ]
+      },
+      {
+        "mse": 1.7177187204360962,
+        "sample_global_idx": 244735,
+        "top_features": [
+          {
+            "feature": "Min Packet Length",
+            "shap": -0.8961611986160278,
+            "value_std": -0.9961138367652893
+          },
+          {
+            "feature": "Max Packet Length",
+            "shap": -0.8837383389472961,
+            "value_std": 1.8166530132293701
+          },
+          {
+            "feature": "Packet Length Std",
+            "shap": -0.47741439938545227,
+            "value_std": 1.9490586519241333
+          },
+          {
+            "feature": "Bwd Packet Length Std",
+            "shap": 0.4759499728679657,
+            "value_std": 2.3733086585998535
+          },
+          {
+            "feature": "Fwd IAT Std",
+            "shap": -0.4529394209384918,
+            "value_std": 2.1387572288513184
+          },
+          {
+            "feature": "Flow IAT Min",
+            "shap": -0.44438308477401733,
+            "value_std": -1.0112751722335815
+          },
+          {
+            "feature": "Bwd Header Length",
+            "shap": 0.41812828183174133,
+            "value_std": 0.994006335735321
+          },
+          {
+            "feature": "Flow Bytes/s",
+            "shap": -0.3817518949508667,
+            "value_std": -0.5725526213645935
+          },
+          {
+            "feature": "Bwd IAT Max",
+            "shap": -0.37939777970314026,
+            "value_std": 2.2224578857421875
+          },
+          {
+            "feature": "Bwd IAT Total",
+            "shap": -0.37226617336273193,
+            "value_std": 2.05073618888855
+          }
+        ]
+      },
+      {
+        "mse": 1.711761474609375,
+        "sample_global_idx": 199105,
+        "top_features": [
+          {
+            "feature": "Min Packet Length",
+            "shap": -0.8953369855880737,
+            "value_std": -0.9961138367652893
+          },
+          {
+            "feature": "Max Packet Length",
+            "shap": -0.8349571824073792,
+            "value_std": 1.69890296459198
+          },
+          {
+            "feature": "Bwd Header Length",
+            "shap": 0.49158909916877747,
+            "value_std": 1.0677556991577148
+          },
+          {
+            "feature": "Packet Length Std",
+            "shap": -0.46009567379951477,
+            "value_std": 1.8307965993881226
+          },
+          {
+            "feature": "Bwd Packet Length Std",
+            "shap": 0.4546618163585663,
+            "value_std": 2.2446978092193604
+          },
+          {
+            "feature": "Fwd IAT Std",
+            "shap": -0.45404067635536194,
+            "value_std": 2.1394784450531006
+          },
+          {
+            "feature": "Flow IAT Min",
+            "shap": -0.4091801941394806,
+            "value_std": -0.8272632956504822
+          },
+          {
+            "feature": "Flow Bytes/s",
+            "shap": -0.3832169473171234,
+            "value_std": -0.5735764503479004
+          },
+          {
+            "feature": "Bwd IAT Max",
+            "shap": -0.381369948387146,
+            "value_std": 2.223104476928711
+          },
+          {
+            "feature": "Bwd IAT Total",
+            "shap": -0.3708511292934418,
+            "value_std": 2.0514938831329346
+          }
+        ]
+      },
+      {
+        "mse": 1.7055014371871948,
+        "sample_global_idx": 112410,
+        "top_features": [
+          {
+            "feature": "Min Packet Length",
+            "shap": -0.8965576887130737,
+            "value_std": -0.9961138367652893
+          },
+          {
+            "feature": "Max Packet Length",
+            "shap": -0.885019838809967,
+            "value_std": 1.8166530132293701
+          },
+          {
+            "feature": "Bwd Packet Length Std",
+            "shap": 0.473954975605011,
+            "value_std": 2.3733086585998535
+          },
+          {
+            "feature": "Packet Length Std",
+            "shap": -0.46901145577430725,
+            "value_std": 1.9358757734298706
+          },
+          {
+            "feature": "Fwd IAT Std",
+            "shap": -0.449844628572464,
+            "value_std": 2.098292827606201
+          },
+          {
+            "feature": "Flow IAT Min",
+            "shap": -0.44681933522224426,
+            "value_std": -1.0112751722335815
+          },
+          {
+            "feature": "Bwd Header Length",
+            "shap": 0.4200226664543152,
+            "value_std": 0.994006335735321
+          },
+          {
+            "feature": "Flow Bytes/s",
+            "shap": -0.3780405521392822,
+            "value_std": -0.5424998998641968
+          },
+          {
+            "feature": "Bwd IAT Max",
+            "shap": -0.37589821219444275,
+            "value_std": 2.19877028465271
+          },
+          {
+            "feature": "Bwd IAT Total",
+            "shap": -0.36969193816185,
+            "value_std": 2.0283377170562744
+          }
+        ]
+      },
+      {
+        "mse": 1.6657778024673462,
+        "sample_global_idx": 142853,
+        "top_features": [
+          {
+            "feature": "Min Packet Length",
+            "shap": -0.8960223197937012,
+            "value_std": -0.9961138367652893
+          },
+          {
+            "feature": "Max Packet Length",
+            "shap": -0.8849986791610718,
+            "value_std": 1.817429542541504
+          },
+          {
+            "feature": "Bwd Packet Length Std",
+            "shap": 0.47708266973495483,
+            "value_std": 2.373478889465332
+          },
+          {
+            "feature": "Packet Length Std",
+            "shap": -0.4674353003501892,
+            "value_std": 1.9363007545471191
+          },
+          {
+            "feature": "Fwd IAT Std",
+            "shap": -0.4483278691768646,
+            "value_std": 2.1224191188812256
+          },
+          {
+            "feature": "Bwd Header Length",
+            "shap": 0.4209296703338623,
+            "value_std": 0.994006335735321
+          },
+          {
+            "feature": "Flow IAT Min",
+            "shap": -0.4140087962150574,
+            "value_std": -0.8272632956504822
+          },
+          {
+            "feature": "Flow Bytes/s",
+            "shap": -0.3879086673259735,
+            "value_std": -0.5713067650794983
+          },
+          {
+            "feature": "Bwd IAT Max",
+            "shap": -0.3748127222061157,
+            "value_std": 2.2206664085388184
+          },
+          {
+            "feature": "Bwd IAT Total",
+            "shap": -0.3699006736278534,
+            "value_std": 2.0489017963409424
+          }
+        ]
+      }
+    ],
+    "benign_top10": [
+      {
+        "mse": 0.08632998168468475,
+        "sample_global_idx": 244041,
+        "top_features": [
+          {
+            "feature": "Max Packet Length",
+            "shap": -0.841135561466217,
+            "value_std": 1.69890296459198
+          },
+          {
+            "feature": "Min Packet Length",
+            "shap": -0.7978554368019104,
+            "value_std": -0.9961138367652893
+          },
+          {
+            "feature": "Packet Length Mean",
+            "shap": -0.5409441590309143,
+            "value_std": 1.6940428018569946
+          },
+          {
+            "feature": "Bwd Packet Length Std",
+            "shap": 0.4729461967945099,
+            "value_std": 1.395577311515808
+          },
+          {
+            "feature": "Fwd Packet Length Min",
+            "shap": 0.43722161650657654,
+            "value_std": -1.0085761547088623
+          },
+          {
+            "feature": "Fwd IAT Std",
+            "shap": -0.3725922107696533,
+            "value_std": 2.1263699531555176
+          },
+          {
+            "feature": "Flow IAT Min",
+            "shap": -0.35450172424316406,
+            "value_std": -0.40000081062316895
+          },
+          {
+            "feature": "Total Length of Fwd Packets",
+            "shap": 0.32583919167518616,
+            "value_std": 2.2778258323669434
+          },
+          {
+            "feature": "act_data_pkt_fwd",
+            "shap": -0.3180999457836151,
+            "value_std": 0.9787681698799133
+          },
+          {
+            "feature": "Bwd IAT Total",
+            "shap": -0.31695300340652466,
+            "value_std": 2.053148031234741
+          }
+        ]
+      },
+      {
+        "mse": 0.04427264258265495,
+        "sample_global_idx": 36221,
+        "top_features": [
+          {
+            "feature": "act_data_pkt_fwd",
+            "shap": -0.5075586438179016,
+            "value_std": 0.9787681698799133
+          },
+          {
+            "feature": "Bwd Header Length",
+            "shap": -0.47690048813819885,
+            "value_std": -0.0016844349447637796
+          },
+          {
+            "feature": "Bwd IAT Mean",
+            "shap": -0.4041195213794708,
+            "value_std": 1.949136734008789
+          },
+          {
+            "feature": "ACK Flag Count",
+            "shap": 0.37059783935546875,
+            "value_std": 1.5381381511688232
+          },
+          {
+            "feature": "Flow Bytes/s",
+            "shap": -0.36596137285232544,
+            "value_std": -0.8134759664535522
+          },
+          {
+            "feature": "Bwd IAT Total",
+            "shap": -0.3583478033542633,
+            "value_std": 1.6015852689743042
+          },
+          {
+            "feature": "Bwd IAT Min",
+            "shap": 0.31039705872535706,
+            "value_std": 3.9092514514923096
+          },
+          {
+            "feature": "Fwd IAT Std",
+            "shap": -0.3094485402107239,
+            "value_std": 1.6747459173202515
+          },
+          {
+            "feature": "Min Packet Length",
+            "shap": -0.29817500710487366,
+            "value_std": 0.07406710088253021
+          },
+          {
+            "feature": "Bwd Packets/s",
+            "shap": 0.2719700336456299,
+            "value_std": -1.001573920249939
+          }
+        ]
+      },
+      {
+        "mse": 0.02455112710595131,
+        "sample_global_idx": 50731,
+        "top_features": [
+          {
+            "feature": "Bwd Header Length",
+            "shap": 0.8891514539718628,
+            "value_std": 1.4975534677505493
+          },
+          {
+            "feature": "Max Packet Length",
+            "shap": -0.6208904981613159,
+            "value_std": 1.2442152500152588
+          },
+          {
+            "feature": "Bwd Packet Length Std",
+            "shap": 0.5225253701210022,
+            "value_std": 1.8884652853012085
+          },
+          {
+            "feature": "act_data_pkt_fwd",
+            "shap": -0.43888571858406067,
+            "value_std": 2.3621833324432373
+          },
+          {
+            "feature": "Fwd IAT Std",
+            "shap": -0.43635404109954834,
+            "value_std": 1.9699572324752808
+          },
+          {
+            "feature": "Flow IAT Min",
+            "shap": -0.3854820728302002,
+            "value_std": -0.8272632956504822
+          },
+          {
+            "feature": "Packet Length Mean",
+            "shap": -0.3773951232433319,
+            "value_std": 1.2306597232818604
+          },
+          {
+            "feature": "Active Std",
+            "shap": -0.33504718542099,
+            "value_std": 2.4557371139526367
+          },
+          {
+            "feature": "Min Packet Length",
+            "shap": -0.314311683177948,
+            "value_std": 0.07406710088253021
+          },
+          {
+            "feature": "Flow Bytes/s",
+            "shap": -0.3108821213245392,
+            "value_std": -0.5179636478424072
+          }
+        ]
+      },
+      {
+        "mse": 0.02296556904911995,
+        "sample_global_idx": 368658,
+        "top_features": [
+          {
+            "feature": "Min Packet Length",
+            "shap": -0.7834241986274719,
+            "value_std": -0.9961138367652893
+          },
+          {
+            "feature": "Flow Bytes/s",
+            "shap": -0.7809732556343079,
+            "value_std": -1.2273423671722412
+          },
+          {
+            "feature": "Fwd Packet Length Min",
+            "shap": 0.5002179145812988,
+            "value_std": -1.0085761547088623
+          },
+          {
+            "feature": "Packet Length Mean",
+            "shap": 0.4710007905960083,
+            "value_std": -1.2026700973510742
+          },
+          {
+            "feature": "Bwd IAT Min",
+            "shap": 0.441351056098938,
+            "value_std": 3.751802444458008
+          },
+          {
+            "feature": "Fwd IAT Min",
+            "shap": -0.4247557520866394,
+            "value_std": 2.047020435333252
+          },
+          {
+            "feature": "Bwd Header Length",
+            "shap": -0.397482305765152,
+            "value_std": 0.14543414115905762
+          },
+          {
+            "feature": "Max Packet Length",
+            "shap": 0.3226262629032135,
+            "value_std": -0.933818519115448
+          },
+          {
+            "feature": "Flow Duration",
+            "shap": -0.32203182578086853,
+            "value_std": 0.9851629734039307
+          },
+          {
+            "feature": "Average Packet Size",
+            "shap": 0.30337321758270264,
+            "value_std": -1.1867921352386475
+          }
+        ]
+      },
+      {
+        "mse": 0.01779918372631073,
+        "sample_global_idx": 456019,
+        "top_features": [
+          {
+            "feature": "Bwd Header Length",
+            "shap": -2.3728461265563965,
+            "value_std": -2.1298232078552246
+          },
+          {
+            "feature": "Bwd Packets/s",
+            "shap": 0.6071996688842773,
+            "value_std": -1.0926134586334229
+          },
+          {
+            "feature": "Down/Up Ratio",
+            "shap": 0.49430161714553833,
+            "value_std": -1.3261994123458862
+          },
+          {
+            "feature": "FIN Flag Count",
+            "shap": -0.39465683698654175,
+            "value_std": 9.051889419555664
+          },
+          {
+            "feature": "ACK Flag Count",
+            "shap": 0.3545386791229248,
+            "value_std": -0.6501366496086121
+          },
+          {
+            "feature": "act_data_pkt_fwd",
+            "shap": -0.31730854511260986,
+            "value_std": -0.11103943735361099
+          },
+          {
+            "feature": "Max Packet Length",
+            "shap": 0.281254380941391,
+            "value_std": -0.933818519115448
+          },
+          {
+            "feature": "Packet Length Mean",
+            "shap": 0.25776898860931396,
+            "value_std": -0.8262656331062317
+          },
+          {
+            "feature": "Fwd Packet Length Min",
+            "shap": 0.25283288955688477,
+            "value_std": 0.06325565278530121
+          },
+          {
+            "feature": "Flow IAT Max",
+            "shap": 0.21635949611663818,
+            "value_std": -1.235966444015503
+          }
+        ]
+      },
+      {
+        "mse": 0.017786195501685143,
+        "sample_global_idx": 447185,
+        "top_features": [
+          {
+            "feature": "Bwd Header Length",
+            "shap": -2.3729145526885986,
+            "value_std": -2.1298232078552246
+          },
+          {
+            "feature": "Bwd Packets/s",
+            "shap": 0.6072131991386414,
+            "value_std": -1.0926134586334229
+          },
+          {
+            "feature": "Down/Up Ratio",
+            "shap": 0.4945668876171112,
+            "value_std": -1.3261994123458862
+          },
+          {
+            "feature": "FIN Flag Count",
+            "shap": -0.3949129581451416,
+            "value_std": 9.051889419555664
+          },
+          {
+            "feature": "ACK Flag Count",
+            "shap": 0.3545377254486084,
+            "value_std": -0.6501366496086121
+          },
+          {
+            "feature": "act_data_pkt_fwd",
+            "shap": -0.31734955310821533,
+            "value_std": -0.11103943735361099
+          },
+          {
+            "feature": "Max Packet Length",
+            "shap": 0.28127291798591614,
+            "value_std": -0.933818519115448
+          },
+          {
+            "feature": "Packet Length Mean",
+            "shap": 0.25784727931022644,
+            "value_std": -0.8262656331062317
+          },
+          {
+            "feature": "Fwd Packet Length Min",
+            "shap": 0.25282061100006104,
+            "value_std": 0.06325565278530121
+          },
+          {
+            "feature": "Flow IAT Max",
+            "shap": 0.21606376767158508,
+            "value_std": -1.231671690940857
+          }
+        ]
+      },
+      {
+        "mse": 0.016922269016504288,
+        "sample_global_idx": 273227,
+        "top_features": [
+          {
+            "feature": "Min Packet Length",
+            "shap": -0.7866191864013672,
+            "value_std": -0.9961138367652893
+          },
+          {
+            "feature": "Fwd Packet Length Min",
+            "shap": 0.48819541931152344,
+            "value_std": -1.0085761547088623
+          },
+          {
+            "feature": "act_data_pkt_fwd",
+            "shap": -0.4788375496864319,
+            "value_std": 1.1956156492233276
+          },
+          {
+            "feature": "Max Packet Length",
+            "shap": -0.4632856845855713,
+            "value_std": 0.8282140493392944
+          },
+          {
+            "feature": "PSH Flag Count",
+            "shap": 0.46255889534950256,
+            "value_std": 1.7123169898986816
+          },
+          {
+            "feature": "Flow IAT Min",
+            "shap": -0.37889114022254944,
+            "value_std": -0.5840127468109131
+          },
+          {
+            "feature": "Bwd Packet Length Std",
+            "shap": 0.3772154748439789,
+            "value_std": 1.093317985534668
+          },
+          {
+            "feature": "Flow Bytes/s",
+            "shap": -0.28721898794174194,
+            "value_std": -0.4213341176509857
+          },
+          {
+            "feature": "Flow Duration",
+            "shap": -0.2459096759557724,
+            "value_std": 1.1153544187545776
+          },
+          {
+            "feature": "Active Mean",
+            "shap": 0.24292950332164764,
+            "value_std": 2.581058979034424
+          }
+        ]
+      },
+      {
+        "mse": 0.015517770312726498,
+        "sample_global_idx": 392450,
+        "top_features": [
+          {
+            "feature": "Min Packet Length",
+            "shap": -0.8076919317245483,
+            "value_std": -0.9961138367652893
+          },
+          {
+            "feature": "Bwd Header Length",
+            "shap": 0.782379150390625,
+            "value_std": 1.5016250610351562
+          },
+          {
+            "feature": "Max Packet Length",
+            "shap": -0.7813865542411804,
+            "value_std": 1.5363351106643677
+          },
+          {
+            "feature": "act_data_pkt_fwd",
+            "shap": -0.6752108931541443,
+            "value_std": 2.793811798095703
+          },
+          {
+            "feature": "Packet Length Mean",
+            "shap": -0.5323091745376587,
+            "value_std": 1.7112891674041748
+          },
+          {
+            "feature": "Fwd Packet Length Min",
+            "shap": 0.4998159408569336,
+            "value_std": -1.0085761547088623
+          },
+          {
+            "feature": "Bwd Packet Length Std",
+            "shap": 0.4968755841255188,
+            "value_std": 1.9809938669204712
+          },
+          {
+            "feature": "PSH Flag Count",
+            "shap": 0.3899148106575012,
+            "value_std": 1.7123169898986816
+          },
+          {
+            "feature": "Flow IAT Min",
+            "shap": -0.3754955530166626,
+            "value_std": -0.5356112718582153
+          },
+          {
+            "feature": "Total Fwd Packets",
+            "shap": -0.3624937832355499,
+            "value_std": 2.1128060817718506
+          }
+        ]
+      },
+      {
+        "mse": 0.014305313117802143,
+        "sample_global_idx": 439167,
+        "top_features": [
+          {
+            "feature": "Bwd Header Length",
+            "shap": -0.773151695728302,
+            "value_std": -0.3850969970226288
+          },
+          {
+            "feature": "Bwd Packets/s",
+            "shap": 0.4879116117954254,
+            "value_std": -1.0478651523590088
+          },
+          {
+            "feature": "Flow Bytes/s",
+            "shap": -0.4196990728378296,
+            "value_std": -0.8407644629478455
+          },
+          {
+            "feature": "act_data_pkt_fwd",
+            "shap": -0.3847815990447998,
+            "value_std": 0.9787681698799133
+          },
+          {
+            "feature": "Fwd IAT Std",
+            "shap": -0.3581309914588928,
+            "value_std": 1.6882635354995728
+          },
+          {
+            "feature": "Min Packet Length",
+            "shap": -0.3260634243488312,
+            "value_std": 0.07406710088253021
+          },
+          {
+            "feature": "Down/Up Ratio",
+            "shap": 0.2968243360519409,
+            "value_std": -1.3261994123458862
+          },
+          {
+            "feature": "Bwd Packet Length Min",
+            "shap": -0.29677367210388184,
+            "value_std": 0.7412501573562622
+          },
+          {
+            "feature": "Flow Duration",
+            "shap": -0.25010383129119873,
+            "value_std": 1.1123470067977905
+          },
+          {
+            "feature": "ACK Flag Count",
+            "shap": 0.2385675311088562,
+            "value_std": 1.5381381511688232
+          }
+        ]
+      },
+      {
+        "mse": 0.013149368576705456,
+        "sample_global_idx": 432534,
+        "top_features": [
+          {
+            "feature": "act_data_pkt_fwd",
+            "shap": -0.7173207998275757,
+            "value_std": 1.5377757549285889
+          },
+          {
+            "feature": "Flow IAT Min",
+            "shap": -0.44228607416152954,
+            "value_std": -0.8272632956504822
+          },
+          {
+            "feature": "Bwd Packet Length Min",
+            "shap": -0.33884376287460327,
+            "value_std": 1.0323078632354736
+          },
+          {
+            "feature": "Flow Bytes/s",
+            "shap": -0.2839648127555847,
+            "value_std": -0.3983406126499176
+          },
+          {
+            "feature": "Flow Duration",
+            "shap": -0.23680974543094635,
+            "value_std": 0.9992521405220032
+          },
+          {
+            "feature": "Bwd IAT Total",
+            "shap": -0.23551110923290253,
+            "value_std": 1.530855417251587
+          },
+          {
+            "feature": "Bwd Packet Length Max",
+            "shap": 0.2190466672182083,
+            "value_std": 0.29564931988716125
+          },
+          {
+            "feature": "ACK Flag Count",
+            "shap": 0.20832788944244385,
+            "value_std": -0.6501366496086121
+          },
+          {
+            "feature": "Max Packet Length",
+            "shap": -0.19329501688480377,
+            "value_std": 0.17090719938278198
+          },
+          {
+            "feature": "Bwd IAT Std",
+            "shap": 0.19005027413368225,
+            "value_std": 1.9043292999267578
+          }
+        ]
+      }
+    ]
+  }
+}
